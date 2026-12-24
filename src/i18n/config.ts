@@ -1,15 +1,50 @@
 /**
- * Korean only, deliberately (owner decision, 2026-08-06).
+ * Two locales, one set of URLs (owner decision, 2026-12-24 — supersedes the
+ * Korean-only one of 2026-08-07).
  *
- * `en.json` used to be maintained at full parity — 800+ keys — behind a
- * language switcher that was never built, so no user could ever reach it. It
- * was deleted rather than left as a second catalog nobody read.
- *
- * next-intl stays: it is what keeps copy out of components, which is a project
- * invariant independent of how many languages ship. Re-adding a locale means
- * adding a file here and a switcher; nothing else in the app assumes one.
+ * Korean is the source language: `messages/ko.json` is written first and
+ * `messages/en.json` mirrors it key for key (enforced by test/i18n.test.ts).
  */
-export const locales = ["ko"] as const;
+export const locales = ["ko", "en"] as const;
 export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = "ko";
+
+/** Written by the language switcher only, so it always means a real choice. */
+export const LOCALE_COOKIE = "motoo_locale";
+
+export function isLocale(v: unknown): v is Locale {
+  return (locales as readonly unknown[]).includes(v);
+}
+
+/**
+ * Which language a request gets.
+ *
+ * An explicit choice always wins. Otherwise a browser that lists Korean
+ * *anywhere* gets Korean, not only when it lists it first: plenty of Koreans
+ * run an English OS and send `en-US,en,ko`, and they are not the visitors the
+ * English version is for.
+ *
+ * No header (or a bare `*`) means a crawler or link-preview bot rather than a
+ * person. Those get Korean, so search results and KakaoTalk cards stay Korean.
+ */
+export function negotiateLocale(
+  chosen: string | null | undefined,
+  acceptLanguage: string | null | undefined,
+): Locale {
+  if (isLocale(chosen)) return chosen;
+
+  const tags = (acceptLanguage ?? "")
+    .split(",")
+    .map((part) => {
+      const [tag, ...params] = part.trim().toLowerCase().split(";");
+      const q = params.map((p) => p.trim()).find((p) => p.startsWith("q="));
+      return { tag: tag.trim(), q: q ? Number(q.slice(2)) : 1 };
+    })
+    .filter(({ tag, q }) => tag && tag !== "*" && q > 0);
+
+  if (tags.length === 0) return defaultLocale;
+  return tags.some(({ tag }) => tag === "ko" || tag.startsWith("ko-"))
+    ? "ko"
+    : "en";
+}

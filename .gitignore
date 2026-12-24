@@ -48,3 +48,6 @@ next-env.d.ts
 
 # local-only deploy runbook (contains generated AUTH_SECRET) — never commit
 *.local.md
+
+# design-taste-frontend inspector output
+.taste-skill/

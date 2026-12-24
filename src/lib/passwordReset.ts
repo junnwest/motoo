@@ -2,6 +2,8 @@ import { createHash, randomBytes } from "node:crypto";
 import { prisma } from "@/lib/db";
 import { hashPassword } from "@/lib/password";
 import { getEmailProvider, EMAIL_FROM } from "@/lib/email";
+import { emailCopy } from "@/lib/email/copy";
+import { defaultLocale, type Locale } from "@/i18n/config";
 import { reportWarning } from "@/lib/report";
 
 /**
@@ -44,6 +46,7 @@ export type RequestResetResult = { ok: true };
 export async function requestPasswordReset(
   email: string,
   origin: string,
+  locale: Locale = defaultLocale,
 ): Promise<RequestResetResult> {
   const normalized = email.trim().toLowerCase();
   const backer = await prisma.backer.findUnique({
@@ -74,19 +77,20 @@ export async function requestPasswordReset(
   });
 
   const url = `${origin}/reset/${token}`;
+  const t = emailCopy(locale);
   const result = await getEmailProvider().send({
     to: normalized,
-    subject: "[motoo] 비밀번호 재설정",
+    subject: t("reset.subject"),
     text: [
-      `${backer.nickname}님, 안녕하세요.`,
+      t("greeting", { name: backer.nickname }),
       "",
-      "비밀번호를 재설정하려면 아래 링크를 열어주세요. 30분 안에 사용해야 해요.",
+      t("reset.body"),
       "",
       url,
       "",
-      "본인이 요청한 것이 아니라면 이 메일은 무시하셔도 괜찮아요. 비밀번호는 그대로예요.",
+      t("reset.ignore"),
       "",
-      `보낸 사람: ${EMAIL_FROM}`,
+      t("sender", { from: EMAIL_FROM }),
     ].join("\n"),
   });
 

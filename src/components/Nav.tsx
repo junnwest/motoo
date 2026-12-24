@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 import { headers } from "next/headers";
 import { getTranslations } from "next-intl/server";
 import { BrandLogo } from "./BrandLogo";
@@ -173,6 +174,7 @@ export async function Nav() {
           </div>
         ) : (
           <div className="flex items-center gap-3 sm:gap-4">
+            <LanguageSwitcher className="text-sm font-semibold text-body hover:text-coral-deep" />
             <Link
               href="/login"
               className="text-base font-semibold text-ink hover:text-coral-deep"

@@ -6,6 +6,10 @@ import { IconAward, IconTag, IconTrend, IconSend } from "@/components/ui/Icons";
 import { ButtonLink } from "@/components/ui/Button";
 import { FoundingBadge } from "@/components/FoundingBadge";
 import { MarketingNudge } from "@/components/MarketingNudge";
+import { supportMailto } from "@/lib/support";
+import { HeroMochis } from "@/components/HeroMochis";
+import { FlowSteps } from "@/components/FlowSteps";
+import { Reveal } from "@/components/ui/Reveal";
 
 /**
  * The public face of motoo while `PRELAUNCH=1`.
@@ -40,6 +44,15 @@ export async function PrelaunchLanding({
 } = {}) {
   const t = await getTranslations("prelaunch");
 
+  // The way in for a creator we haven't reached yet. The page refuses signup
+  // without an invite link, so without this a creator who wants in had no way
+  // to say so (the contact copy existed in ko.json and was never rendered).
+  // Same address as the footer's 고객센터 — one source, src/lib/support.ts.
+  const mailto = supportMailto();
+  const contactHref = mailto
+    ? `${mailto}?subject=${encodeURIComponent(t("contactSubject"))}`
+    : null;
+
   const perks = [
     { Icon: IconAward, title: t("perk1Title"), body: t("perk1Body") },
     { Icon: IconTag, title: t("perk2Title"), body: t("perk2Body") },
@@ -51,31 +64,48 @@ export async function PrelaunchLanding({
     <>
       <Nav />
       <main id="main">
-        <section className="px-6 pb-16 pt-20 sm:px-14 sm:pb-20 sm:pt-28">
-          <div className="mx-auto max-w-[720px] text-center">
-            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-line-3 bg-card px-3.5 py-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-coral" />
+        {/* `isolate` so the mochi layer's -z-10 sits behind this section's
+            content without falling behind the page. The glow is a radial fade
+            with no edge — the old hero band was dropped (DECISIONS 2026-08-28)
+            for the hard seam it made under the nav, which this can't. */}
+        <section className="relative isolate px-6 pb-16 pt-20 sm:px-14 sm:pb-20 sm:pt-28">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(ellipse_60%_55%_at_50%_30%,var(--color-coral-chip),transparent_70%)]"
+          />
+          <HeroMochis />
+          <div className="mx-auto max-w-[960px] text-center">
+            {/* Status pill only when signed in, where it says something new
+                (설정 완료 / 설정 미완료). Signed out it repeated the paragraph
+                under the headline. */}
+            {signedIn ? (
+            <div className="enter mb-7 inline-flex items-center gap-2 rounded-full border border-line-3 bg-card px-3.5 py-1.5">
+              {/* A live dot: it pulses, because "not open yet" is a state that
+                  is changing, not a closed door. */}
+              <span className="relative flex h-1.5 w-1.5">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-coral opacity-60" />
+                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-coral" />
+              </span>
               <span className="text-xs font-semibold uppercase tracking-[0.08em] text-coral-deep">
-                {signedIn
-                  ? signedIn.creatorHandle
-                    ? t("doneEyebrow")
-                    : signedIn.founding
-                      ? t("resumeEyebrow")
-                      : t("doneEyebrow")
-                  : t("eyebrow")}
+                {signedIn.creatorHandle
+                  ? t("doneEyebrow")
+                  : signedIn.founding
+                    ? t("resumeEyebrow")
+                    : t("doneEyebrow")}
               </span>
             </div>
+            ) : null}
 
             {signedIn ? (
               <>
-                <h1 className="break-keep text-4xl font-extrabold leading-tight tracking-[-0.04em] sm:text-6xl">
+                <h1 className="enter enter-1 break-keep text-balance text-[clamp(2.375rem,5.6vw,5rem)] font-extrabold leading-[1.08] tracking-[-0.045em]">
                   {signedIn.creatorHandle
                     ? t("doneTitle")
                     : signedIn.founding
                       ? t("resumeTitle")
                       : t("waitTitle")}
                 </h1>
-                <p className="mx-auto mt-6 max-w-[540px] break-keep text-lg leading-relaxed text-body">
+                <p className="enter enter-2 mx-auto mt-6 max-w-[540px] break-keep text-lg leading-relaxed text-body">
                   {signedIn.creatorHandle
                     ? t("doneBody")
                     : signedIn.founding
@@ -84,7 +114,7 @@ export async function PrelaunchLanding({
                 </p>
 
                 {signedIn.creatorHandle ? (
-                  <div className="mx-auto mt-8 flex max-w-[420px] flex-col items-center gap-3 border border-line-2 bg-card px-8 py-6">
+                  <div className="enter enter-3 mx-auto mt-8 flex max-w-[420px] flex-col items-center gap-3 border border-line-2 bg-card px-8 py-6 shadow-card">
                     <span className="text-2xs font-semibold uppercase tracking-[0.08em] text-muted">
                       {t("doneHandle")}
                     </span>
@@ -134,7 +164,7 @@ export async function PrelaunchLanding({
                      "wait for launch" state below: telling someone with unfinished
                      setup to sit tight, directly above a button asking them to
                      finish it, is a contradiction they have to resolve themselves. */
-                  <div className="mt-8">
+                  <div className="enter enter-3 mt-8">
                     <ButtonLink
                       href="/creator/onboarding"
                       variant="primary"
@@ -177,37 +207,52 @@ export async function PrelaunchLanding({
               </>
             ) : (
               <>
-                <h1 className="break-keep text-4xl font-extrabold leading-tight tracking-[-0.04em] sm:text-6xl">
+                <h1 className="enter enter-1 break-keep text-balance text-[clamp(2.375rem,5.6vw,5rem)] font-extrabold leading-[1.08] tracking-[-0.045em]">
                   {t("title")}
                 </h1>
-                <p className="mx-auto mt-6 max-w-[540px] break-keep text-lg leading-relaxed text-body">
+                <p className="enter enter-2 mx-auto mt-6 max-w-[540px] break-keep text-lg leading-relaxed text-body">
                   {t("body")}
                 </p>
 
-                <p className="mt-8 break-keep text-sm text-muted">
+                {/* What an invited creator actually needs to know, so it reads
+                    at body size in full ink — it used to be the smallest,
+                    greyest text on the page. 로그인 is a real button: it is the
+                    one action anyone here can take right now. */}
+                <p className="enter enter-3 mx-auto mt-10 max-w-[540px] break-keep text-base font-semibold text-ink">
                   {t("haveInvite")}
                 </p>
-                <p className="mt-2 text-sm text-muted">
-                  {t("loginPrompt")}{" "}
-                  <Link
-                    href="/login"
-                    className="font-semibold text-coral-deep hover:underline"
-                  >
+                <div className="enter enter-4 mt-5 flex items-center justify-center gap-3">
+                  <span className="text-sm text-body">{t("loginPrompt")}</span>
+                  <ButtonLink href="/login" variant="secondary" size="md">
                     {t("loginCta")}
-                  </Link>
-                </p>
+                  </ButtonLink>
+                </div>
               </>
             )}
           </div>
         </section>
 
-        {/* What motoo is — a stranger landing here has no other page to learn from. */}
-        <section className="mx-auto max-w-[860px] px-6 pb-20 sm:px-14">
-          <div className="border border-line-2 bg-card px-8 py-9 sm:px-10">
-            <h2 className="break-keep text-xl font-bold">{t("what")}</h2>
-            <p className="mt-3 break-keep text-base leading-relaxed text-body">
+        {/* What motoo is — a stranger landing here has no other page to learn
+            from. The paragraph says it; the three steps show the order, which
+            is the part people get wrong (the mochi comes after the donation,
+            as a bonus — it is never sold). */}
+        <section className="mx-auto max-w-[960px] px-6 pb-20 sm:px-14 sm:pb-24">
+          <div className="border-t border-line pt-14 text-center">
+            <h2 className="break-keep text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">
+              {t("what")}
+            </h2>
+            <p className="mx-auto mt-3 max-w-[560px] break-keep text-base leading-relaxed text-body">
               {t("whatBody")}
             </p>
+            <div className="mt-12">
+              <FlowSteps
+                steps={[
+                  { title: t("flow1Title"), body: t("flow1Body") },
+                  { title: t("flow2Title"), body: t("flow2Body") },
+                  { title: t("flow3Title"), body: t("flow3Body") },
+                ]}
+              />
+            </div>
           </div>
         </section>
 
@@ -217,10 +262,10 @@ export async function PrelaunchLanding({
           <h2 className="mb-8 break-keep text-2xl font-extrabold tracking-[-0.03em] sm:text-4xl">
             {t("perksTitle")}
           </h2>
-          <div className="grid grid-cols-1 gap-px overflow-hidden border border-line-2 bg-line sm:grid-cols-2 lg:grid-cols-4">
+          <Reveal className="grid grid-cols-1 gap-px overflow-hidden border border-line-2 bg-line sm:grid-cols-2 lg:grid-cols-4">
             {perks.map(({ Icon, title, body }) => (
-              <div key={title} className="bg-card p-7">
-                <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-coral-chip text-coral-deep">
+              <div key={title} className="group bg-card p-7 transition-colors duration-[var(--duration-settle)] hover:bg-coral-chip/40">
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-coral-chip text-coral-deep transition-colors duration-[var(--duration-settle)] group-hover:bg-coral group-hover:text-white">
                   <Icon className="h-5 w-5" />
                 </span>
                 <h3 className="mt-5 break-keep text-lg font-bold">{title}</h3>
@@ -229,8 +274,25 @@ export async function PrelaunchLanding({
                 </p>
               </div>
             ))}
-          </div>
+          </Reveal>
         </section>
+        {!signedIn && contactHref ? (
+          <section className="bg-cream-warm px-6 py-16 sm:px-14 sm:py-20">
+            <div className="mx-auto flex max-w-[1200px] flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <h2 className="break-keep text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">
+                  {t("contactTitle")}
+                </h2>
+                <p className="mt-2 break-keep text-base leading-relaxed text-body">
+                  {t("contactBody")}
+                </p>
+              </div>
+              <ButtonLink href={contactHref} variant="primary" size="lg" className="flex-none">
+                {t("contactCta")}
+              </ButtonLink>
+            </div>
+          </section>
+        ) : null}
       </main>
       <Footer />
     </>

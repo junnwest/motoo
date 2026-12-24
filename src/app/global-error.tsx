@@ -69,6 +69,8 @@ export default function GlobalError({
             }}
           >
             문제가 생겼어요
+            <br />
+            <span lang="en">Something went wrong</span>
           </h1>
           <p
             style={{
@@ -81,6 +83,11 @@ export default function GlobalError({
           >
             잠시 문제가 있었어요. 다시 시도해 보시고, 계속 이 화면이 보이면
             알려주세요.
+            <br />
+            <span lang="en">
+              We hit a problem. Try again, and let us know if you keep seeing
+              this.
+            </span>
           </p>
           <button
             type="button"
@@ -97,7 +104,7 @@ export default function GlobalError({
               cursor: "pointer",
             }}
           >
-            다시 시도
+            다시 시도 · Try again
           </button>
           {error.digest && (
             <p
@@ -105,11 +112,11 @@ export default function GlobalError({
                 marginTop: 28,
                 fontSize: 11,
                 letterSpacing: "0.04em",
-                color: "#9b8d7c",
+                color: "#80725f",
                 fontFamily: "ui-monospace, monospace",
               }}
             >
-              오류 코드 · {error.digest}
+              오류 코드 · Error code · {error.digest}
             </p>
           )}
         </main>

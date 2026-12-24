@@ -1,0 +1,2031 @@
+{
+  "a11y": {
+    "skipToContent": "Skip to content"
+  },
+  "meta": {
+    "siteName": "motoo",
+    "title": "motoo",
+    "description": "Support creators directly, then spend the bonus mochi you get in their market. The warmest way to get closer to the people you cheer for.",
+    "ogTagline": "Support a creator directly, and spend the mochi you get in their market.",
+    "ogFee": "0% motoo platform fee",
+    "explore": {
+      "title": "Browse creators",
+      "description": "Creators ranked by real support. Find someone you care about and back them with mochi."
+    },
+    "creator": {
+      "title": "{name} (@{handle})",
+      "description": "Support {name} and use your bonus mochi on items in their market. {supporters} supporters are already cheering them on.",
+      "descriptionNoSupporters": "Support {name} and use your bonus mochi on items in their market."
+    },
+    "buy": {
+      "title": "Support {name}",
+      "description": "Support {name} and get mochi as a bonus. Mochi is prepaid credit you can only use in this creator's market."
+    },
+    "creators": {
+      "title": "For creators",
+      "description": "Issue your own mochi, open a market, and receive your fans' support directly."
+    },
+    "refund": {
+      "title": "Refund & cancellation",
+      "description": "When you can withdraw a donation, and how to ask."
+    },
+    "terms": {
+      "title": "Terms of service",
+      "description": "The terms of using motoo."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "How motoo handles your personal data."
+    },
+    "youth": {
+      "title": "Youth protection policy",
+      "description": "What motoo does to protect younger users."
+    },
+    "guidelines": {
+      "title": "Market guidelines",
+      "description": "What creators can and can't sell in their market, and what happens when the rules are broken."
+    },
+    "guardian": {
+      "title": "Guardian consent",
+      "description": "Records the legal guardian's consent needed for donations by users under 19."
+    }
+  },
+  "common": {
+    "brand": "motoo",
+    "login": "Log in",
+    "signup": "Sign up",
+    "search": "Search",
+    "seeAll": "Explore all",
+    "backThisStreamer": "Back",
+    "donate": "Donate",
+    "loading": "Loading…",
+    "collapse": "Collapse",
+    "expand": "Expand",
+    "close": "Close",
+    "creatorRegistered": "Registered creator"
+  },
+  "nav": {
+    "features": "Features",
+    "fees": "Fees",
+    "explore": "Explore",
+    "whatIsMochi": "What is mochi?",
+    "forCreators": "For creators",
+    "forFans": "For fans",
+    "applyAsCreator": "Apply as creator",
+    "dashboard": "Dashboard",
+    "studio": "Studio",
+    "studioGate": {
+      "title": "You're not registered as a creator yet",
+      "body": "motoo Studio is only available to accounts registered as a creator. Once you register you can issue your own mochi and open a market for your fans.",
+      "confirm": "Register as a creator",
+      "cancel": "Do this later"
+    },
+    "backToMotoo": "motoo",
+    "becomeCreator": "Become a creator",
+    "logout": "Log out",
+    "greeting": "{name}",
+    "home": "Home",
+    "notifications": "Notifications",
+    "notificationsEmpty": "No notifications yet",
+    "search": "Search"
+  },
+  "footer": {
+    "fanTagline": "The warmest way to back a creator you love.",
+    "creatorTagline": "Get your fans' support as mochi in your own market. A direct-payout platform for creators.",
+    "colProduct": "Product",
+    "colCompany": "Company",
+    "colExplore": "Explore",
+    "colSupport": "Support",
+    "colTerms": "Legal",
+    "product": {
+      "market": "Market",
+      "creatorDashboard": "Creator dashboard",
+      "mochi": "Mochi"
+    },
+    "company": {
+      "about": "About",
+      "help": "Help center",
+      "notice": "Notices"
+    },
+    "explore": {
+      "creators": "Creators",
+      "categories": "Categories",
+      "whatIsMochi": "What is mochi?"
+    },
+    "support": {
+      "help": "Help center",
+      "faq": "FAQ",
+      "safety": "Safety & trust"
+    },
+    "terms": {
+      "tos": "Terms of service",
+      "privacy": "Privacy policy",
+      "refund": "Refund & cancellation",
+      "youth": "Youth protection policy",
+      "guidelines": "Market guidelines"
+    },
+    "businessIdentity": "주식회사 모투 (motoo) · CEO 이상윤 · Business registration no. 299-87-03781 · 경기도 화성시 동탄구 동탄중심상가1길 36, 8층 801-211에이호 (반송동, 원영빌딩), Republic of Korea",
+    "businessInfo": "Online sales intermediary · Payments are made directly with each creator (the seller). The platform holds no funds.",
+    "fanDisclosure": "Mochi is support — no investment, refund of value, resale, or financial return · Payment is made directly with each creator (seller)."
+  },
+  "errorPage": {
+    "title": "Something went wrong",
+    "body": "We hit a problem. Try again, and let us know if you keep seeing this.",
+    "retry": "Try again",
+    "home": "Go home",
+    "studioTitle": "We couldn't load your Studio",
+    "studioBody": "We hit a problem. Try again — your market and orders are untouched.",
+    "reference": "Error code",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "This page has moved or no longer exists. Try starting from home.",
+    "notFoundCta": "Go home →"
+  },
+  "safety": {
+    "ageCheck": "Age & adult verification",
+    "refundPolicy": "Refund & cancellation policy",
+    "directPg": "Licensed PG direct payment · no funds held"
+  },
+  "fanLanding": {
+    "eyebrow": "Creator support platform",
+    "heroTitle": "Your donation goes straight to the creator.",
+    "heroTitleAccent": "0% motoo fee",
+    "heroTitleTail": ".",
+    "heroSubtitle": "Donate and you get that creator's mochi as a bonus. Spend it in their market.",
+    "searchPlaceholder": "Search creators or categories",
+    "categories": {
+      "all": "All",
+      "game": "Gaming",
+      "daily": "Life",
+      "music": "Music",
+      "virtual": "Virtual",
+      "study": "Study"
+    },
+    "trendingEyebrow": "Discover",
+    "trendingTitle": "Trending creators",
+    "howEyebrow": "How it works",
+    "howTitle": "From donation to market in three steps",
+    "how": {
+      "step1Title": "Find a creator",
+      "step1Body": "Browse or search for a creator you want to support.",
+      "step2Title": "Donate",
+      "step2Body": "Give any amount you like. A licensed payment provider passes it on to the creator.",
+      "step3Title": "Spend your mochi",
+      "step3Body": "Use your bonus mochi in that creator's market."
+    },
+    "benefitsTitle": "Four things you get by donating",
+    "benefits": {
+      "messageTitle": "A message of support",
+      "messageBody": "Send a message with your donation. It reaches the creator exactly as you wrote it.",
+      "perksTitle": "Perks for regulars",
+      "perksBody": "Discord channels, prize draws, handwritten letters and other perks only supporters can get.",
+      "badgeTitle": "Supporter ranking",
+      "badgeBody": "The more you've donated overall, the higher you climb in that creator's supporter ranking.",
+      "dashboardTitle": "Everything in one place",
+      "dashboardBody": "See your donations, the creators you follow and your mochi on one dashboard."
+    },
+    "spotlightEyebrow": "creator of the week",
+    "spotlightBackers": "fans",
+    "spotlightMochi": "mochi received",
+    "mochiExplainerTitle": "Mochi is <accent>support</accent> — not an investment.",
+    "mochiExplainerBody": "There is no refund of value, resale, or financial return. What you receive is the creator's gratitude, supporter perks, and your ranking as a fan. It is never shown as a balance or a value.",
+    "creatorPromptTitle": "Are you a creator?",
+    "creatorPromptBody": "Open your own market and start receiving support.",
+    "creatorPromptCta": "Go to the creator page →",
+    "finalCtaTitle": "Make your first donation.",
+    "finalCtaBody": "Straight to the creator you love, with no platform fee.",
+    "finalCtaPrimary": "Explore creators →",
+    "statsEyebrow": "motoo right now",
+    "statsCreators": "Creators",
+    "statsSupporters": "Fans who donated",
+    "statsMochi": "Mochi given",
+    "statsNote": "Live count",
+    "heroNote": "0% motoo platform fee · payment processing fees not included",
+    "trendingRankLabel": "Rank",
+    "trendingAll": "See all",
+    "howNote": "Mochi is a bonus for donating. It is never sold.",
+    "mochiExplainerLabel": "Good to know",
+    "mochiPoint1Title": "No cashing out or reselling",
+    "mochiPoint1Body": "Mochi can't be transferred or resold. Refunds apply only under set conditions.",
+    "mochiPoint2Title": "No earnings, no market value",
+    "mochiPoint2Body": "Mochi is never shown as money or as something with a value. It doesn't grow or shrink.",
+    "mochiPoint3Title": "For the market only",
+    "mochiPoint3Body": "Mochi can only be used on items in that creator's market.",
+    "mochiExplainerLink": "Read the refund and withdrawal policy"
+  },
+  "creatorLanding": {
+    "eyebrow": "motoo for creators",
+    "heroTitle1": "In your own market,",
+    "heroTitle2": "receive your fans'",
+    "heroAccent": "hearts",
+    "heroTitleTail": " as mochi.",
+    "heroSubtitle": "Issue your own mochi and gift it to fans in <b>your own market</b>. Payment settles directly through a licensed PG.",
+    "ctaApply": "Apply as a creator",
+    "ctaSample": "Browse creators",
+    "trustDirect": "Licensed PG direct payment",
+    "trustNoFunds": "The platform holds no funds",
+    "proofStrip": "Creators with us",
+    "insightEyebrow": "why motoo",
+    "insightTitle1": "What stays isn't your follower count —",
+    "insightAccent": "it's fans you're directly connected to",
+    "insightTitle2": ".",
+    "insightBody": "Bring support scattered across platforms into one place and connect directly with your fans. motoo builds your own mochi market.",
+    "insight": {
+      "card1Title": "Fees run high",
+      "card1Body": "Steep fees on other support platforms eat into your settlement.",
+      "card2Title": "No brand of your own",
+      "card2Body": "You can't build your own market inside someone else's platform.",
+      "card3Title": "Payouts are slow",
+      "card3Body": "It's hard to know when — or how much — you'll actually get paid."
+    },
+    "howEyebrow": "How it works",
+    "howTitle": "Three steps from support to a market",
+    "how": {
+      "step1Title": "Fans back you with mochi",
+      "step1Body": "Payment goes directly to the creator via a licensed PG. The platform holds no funds.",
+      "step2Title": "Fill your market",
+      "step2Body": "Add items to your market for fans to use their mochi on.",
+      "step3Title": "Check the supporter ranking",
+      "step3Body": "See your most dedicated fans at a glance, ranked by total mochi earned."
+    },
+    "mochiExplainerTitle": "Mochi is <accent>support</accent> — not an investment.",
+    "mochiExplainerBody": "There is no refund of value, resale, or financial return. What you receive is your fans' heart and trust, and the data. Payment is delivered directly to the creator via a licensed PG.",
+    "featuresTitle": "Every tool a creator needs",
+    "features": {
+      "crmTitle": "Fan CRM",
+      "crmBody": "Manage regulars with segments, notes, DMs",
+      "perkTitle": "Perk tracker",
+      "perkBody": "Check off fulfillment of promised perks",
+      "payoutTitle": "Settlement & payout",
+      "payoutBody": "PG settlement status, transparently",
+      "analyticsTitle": "Analytics",
+      "analyticsBody": "Growth, traffic, and viewer insights",
+      "marketTitle": "Market management",
+      "marketBody": "Configure the items and prices you sell"
+    },
+    "testimonial": "\"Even with a small audience, I can now show how solid our fandom is. The mochi market let me connect with fans beyond the stream itself.\"",
+    "testimonialName": "@CreatorA",
+    "testimonialMeta": "Virtual · 120 avg. viewers",
+    "finalCtaTitle": "Open your own market, now.",
+    "finalCtaBody": "Apply in 5 minutes — once approved, start issuing mochi right away.",
+    "finalCtaFans": "Are you a fan? ↗",
+    "mock": {
+      "handle": "@CreatorA",
+      "name": "CreatorA",
+      "market": "My market",
+      "price": "₩{price, number}",
+      "item1": "Live shout-out",
+      "item2": "Members-only post",
+      "item3": "Song request",
+      "support": "+312 cheers",
+      "payout": "✓ Direct payout",
+      "logo1": "CHANNEL ◆ LOGO",
+      "logo2": "STUDIO·KR",
+      "logo3": "VIRTUAL LAB",
+      "logo4": "MCN ❉",
+      "logo5": "GAMEZONE"
+    }
+  },
+  "explore": {
+    "eyebrow": "Discover",
+    "title": "Explore creators",
+    "subtitle": "Ranked by real support. Never by money raised.",
+    "searchPlaceholder": "Search creators or categories",
+    "filterCategory": "Category",
+    "filterBackers": "Fans",
+    "sortLabel": "Sort",
+    "sort": {
+      "backers": "Fan count",
+      "newest": "Newest"
+    },
+    "backerCountRanges": {
+      "all": "All",
+      "under50": "Under 50",
+      "50to200": "50–200",
+      "over200": "200+"
+    },
+    "rankingNote": "Ranked by real support · no money-raised leaderboard",
+    "cardSupporters": "{count, plural, one {# fan} other {# fans}} cheering along",
+    "empty": {
+      "title": "No creators match your filters",
+      "body": "Adjust your filters or explore another category.",
+      "cta": "Reset filters"
+    },
+    "resultCount": "{count, plural, one {# creator} other {# creators}}",
+    "filterType": "Type",
+    "avgViewers": "{count, number} avg. viewers"
+  },
+  "profile": {
+    "backers": "backers",
+    "totalMochi": "total mochi",
+    "tiersTitle": "Backing tiers",
+    "tierPerks": "Perks",
+    "tierBackers": "{count} backing",
+    "tierLimit": "{remaining} spots left",
+    "tierBackButton": "Back this tier",
+    "leaderboardTitle": "Supporter ranking",
+    "leaderboardSubtitle": "By total mochi earned · {count, plural, one {# supporter} other {# supporters}}",
+    "leaderboardEmpty": "No fans have donated yet.",
+    "updatesTitle": "Recent updates",
+    "updatesEmpty": "No updates yet.",
+    "backerOnly": "Backer-only update",
+    "backerOnlyBody": "Back this creator to see it.",
+    "notFoundTitle": "Creator not found",
+    "notFoundBody": "Check the address or find them again from Explore.",
+    "backToExplore": "To Explore →",
+    "follow": "Follow",
+    "following": "Following",
+    "followBlocked": "You can't follow this creator right now."
+  },
+  "backing": {
+    "title": "Back {name}",
+    "step": "Step {current} / {total}",
+    "steps": {
+      "age": "Age check",
+      "tier": "Choose tier",
+      "display": "Display",
+      "message": "Message",
+      "pay": "Pay"
+    },
+    "ageGate": {
+      "title": "Let's verify your age first",
+      "body": "We need to check your age before you donate. Under 19s need a guardian's consent and have a spending limit.",
+      "adultLabel": "I am 19 or older",
+      "minorLabel": "I am under 19 and have guardian consent",
+      "birthdate": "Date of birth",
+      "verify": "Verify and continue",
+      "minorCapNote": "A monthly spending cap applies to minors.",
+      "verifiedTitle": "Age verified",
+      "guardianRequired": "Guardian consent was not confirmed. Please try again after obtaining consent."
+    },
+    "tier": {
+      "title": "Choose a backing tier",
+      "select": "Select",
+      "selected": "Selected"
+    },
+    "display": {
+      "title": "How should you appear on the Backer Wall?",
+      "public": "Show my nickname",
+      "publicNote": "Your nickname appears on the Backer Wall.",
+      "nickname": "A different name",
+      "nicknameNote": "Set your own display name.",
+      "nicknamePlaceholder": "Display name",
+      "anonymous": "Anonymous",
+      "anonymousNote": "Shown as 'Anonymous backer'. You still receive your founding number."
+    },
+    "message": {
+      "title": "Leave a message (optional)",
+      "placeholder": "A few words for the creator",
+      "skip": "Continue without a message"
+    },
+    "founding": {
+      "previewLabel": "The founding number you'll receive",
+      "previewNote": "This number is the order in which you first backed. Once set it never changes — it's the real token you receive.",
+      "existingNote": "You already hold founding number {number}. Your number stays the same."
+    },
+    "wallet": {
+      "balance": "My mochi balance",
+      "need": "Mochi needed for this tier",
+      "short": "You're short {amount} mochi",
+      "buyMore": "Top up mochi",
+      "packTitle": "Top up mochi",
+      "packBonus": "+{bonus} bonus",
+      "buy": "Top up",
+      "buying": "Topping up…"
+    },
+    "disclosure": {
+      "title": "Please confirm before paying",
+      "line1": "This backing is <b>support, not an investment.</b>",
+      "line2": "What you receive is the perks and founding badge listed above, with <b>no financial return, refund of value, or profit.</b>",
+      "line3": "Payment is delivered directly to the creator via a licensed PG, and mochi is non-refundable once spent unless stated otherwise.",
+      "agree": "I have read and agree to the above."
+    },
+    "payButton": "Back with {amount} mochi",
+    "processing": "Recording your support…",
+    "success": {
+      "eyebrow": "Backed",
+      "title": "You're now a founding backer of {name}",
+      "foundingLabel": "Your founding number",
+      "body": "You're recorded on the Backer Wall. This number is yours forever.",
+      "viewWall": "See it on the Backer Wall →",
+      "backToProfile": "Back to profile"
+    },
+    "errors": {
+      "ageRequired": "Please complete age verification first.",
+      "tierRequired": "Please select a tier to back.",
+      "disclosureRequired": "Please agree to the notice before paying.",
+      "insufficientMochi": "Not enough mochi. Please top up first.",
+      "generic": "We couldn't record your support. Please try again shortly."
+    }
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "loginSubtitle": "Log in with your email and password.",
+    "email": "Email",
+    "password": "Password",
+    "passwordPlaceholder": "8+ chars, letters & numbers",
+    "passwordConfirm": "Confirm password",
+    "passwordConfirmPlaceholder": "Re-enter your password",
+    "passwordReqLength": "8+ characters",
+    "passwordReqLetter": "A letter",
+    "passwordReqNumber": "A number",
+    "passwordMismatch": "Passwords don't match",
+    "weakPassword": "Password must be 8+ characters with letters and numbers.",
+    "loginButton": "Log in",
+    "loggingIn": "Logging in…",
+    "noAccount": "Want to start as a creator?",
+    "goOnboarding": "Start as a creator →",
+    "invalid": "Email or password is incorrect.",
+    "logout": "Log out",
+    "signupTitle": "Sign up",
+    "signupSubtitle": "Get started in seconds with your email.",
+    "creatorSignupTitle": "Start as a creator",
+    "creatorSignupSubtitle": "Finish signing up and open your Studio right away.",
+    "creatorSignupBadge": "Signing up as a creator",
+    "plainSignupLink": "Sign up as a regular member",
+    "nickname": "Nickname",
+    "nicknamePlaceholder": "The name other fans will see",
+    "signupButton": "Sign up",
+    "signingUp": "Signing up…",
+    "haveAccount": "Already have an account?",
+    "goLogin": "Log in →",
+    "signupNoLoginPrompt": "No account yet?",
+    "goSignup": "Sign up →",
+    "signupModalSubtitle": "Get started in 3 seconds!",
+    "close": "Close",
+    "roleFan": "Supporter",
+    "roleFanTagline": "Here to support?",
+    "roleCreator": "Creator",
+    "roleCreatorTagline": "Here to create?",
+    "startAsFan": "Start as a supporter",
+    "startAsCreator": "Start as a creator",
+    "alreadyMember": "Already a member?",
+    "emailTaken": "That email is already in use.",
+    "signupGeneric": "We couldn't sign you up. Please try again shortly.",
+    "creatorPrompt": "Want to start as a creator?",
+    "orDivider": "or",
+    "socialRecommended": "Sign up with a social account and you can start right away, with no email to confirm.",
+    "linkExistingNotice": "There's already an account with this email. Log in the way you usually do, then link your social account in Settings.",
+    "kakaoContinue": "Continue with Kakao",
+    "naverContinue": "Continue with Naver",
+    "googleContinue": "Continue with Google",
+    "socialComingSoon": "Social login is coming soon. You can start with email for now.",
+    "comingSoonBadge": "Soon",
+    "signupHeroTitle": "The warmest way to support the creators you love",
+    "signupHeroSubtitle": "Support creators, get mochi as a bonus and spend it in their market.",
+    "signupBenefit1": "Support creators and get mochi",
+    "signupBenefit2": "Redeem the items you want in their market",
+    "signupBenefit3": "Manage every creator you support in one place",
+    "tooMany": "Too many attempts. Please try again shortly.",
+    "sessionFailed": "We couldn't log you in. Please try again shortly.",
+    "forgotLink": "Forgot your password?",
+    "reset": {
+      "requestTitle": "Reset your password",
+      "requestSubtitle": "Enter the email you signed up with and we'll send you a reset link.",
+      "emailLabel": "Email",
+      "requestSubmit": "Send reset link",
+      "requestSending": "Sending…",
+      "requestSentTitle": "Check your email",
+      "requestSentBody": "If there's an account with that email, a reset link is on its way. The link works for 30 minutes.",
+      "backToLogin": "Back to login",
+      "newTitle": "Set a new password",
+      "newSubtitle": "Enter the new password you want to use.",
+      "passwordLabel": "New password",
+      "passwordHint": "At least 8 characters, with letters and numbers",
+      "confirmLabel": "Confirm new password",
+      "submit": "Change password",
+      "submitting": "Changing…",
+      "doneTitle": "Your password has been changed",
+      "doneBody": "To keep your account safe, we logged you out on every device. Please log in again with your new password.",
+      "loginCta": "Log in",
+      "invalidTitle": "This link can't be used",
+      "errors": {
+        "unknown": "This link isn't valid. Please request a new one.",
+        "expired": "This link has expired. Please request a new one.",
+        "used": "This link has already been used. Please request a new one.",
+        "weakPassword": "Use at least 8 characters, with letters and numbers.",
+        "mismatch": "The two passwords don't match.",
+        "generic": "Something went wrong. Please try again shortly."
+      },
+      "unavailableSubtitle": "We can't send password reset emails right now.",
+      "unavailableBody": "Our email service isn't ready yet, so we can't send reset links automatically. Contact support and we'll help you directly."
+    },
+    "verify": {
+      "verifiedTitle": "Your email is confirmed",
+      "verifiedBody": "If you ever forget your password, we can now send a reset link to this address.",
+      "changedTitle": "Your email has been changed",
+      "changedBody": "Use your new address to log in from now on.",
+      "failedTitle": "We couldn't confirm your email",
+      "continueCta": "Go home",
+      "settingsCta": "Resend from Settings",
+      "errors": {
+        "unknown": "This link isn't valid. Please request a new one in Settings.",
+        "expired": "This link has expired. Please request a new one in Settings.",
+        "used": "This link has already been used.",
+        "taken": "Another account is already using this email."
+      }
+    },
+    "inviteRequired": "Only invited creators can sign up. Please start again from your invite link.",
+    "inviteInvalid": "This invite link has expired or has already been used."
+  },
+  "creatorOnboarding": {
+    "title": "Start as a creator",
+    "tagline": "Open your own mochi market",
+    "subtitle": "Issue your mochi and let fans use it on items in your market. You can start in five minutes.",
+    "sectionAccount": "Account",
+    "sectionProfile": "Creator profile",
+    "sectionMochi": "Mochi issuance",
+    "email": "Email",
+    "password": "Password",
+    "displayName": "Display name",
+    "displayNamePlaceholder": "The name you use on your channel",
+    "handle": "Profile address",
+    "handleHint": "themotoo.com/s/yourhandle",
+    "handlePlaceholder": "myhandle",
+    "category": "Category",
+    "creatorType": "Creator type",
+    "creatorTypePlaceholder": "e.g. VTuber, music, art",
+    "gender": "Gender",
+    "genderOptions": {
+      "female": "Female",
+      "male": "Male",
+      "other": "Other",
+      "undisclosed": "Prefer not to say"
+    },
+    "age": "Age",
+    "bio": "Bio",
+    "bioPlaceholder": "Introduce yourself to fans in one line",
+    "mochiPrice": "Price per mochi (KRW)",
+    "mochiGoal": "Issuance goal (quantity)",
+    "mochiGoalHint": "A goal only — going past it is fine. e.g. 100 × ₩200 = ₩20,000",
+    "goalSummary": "₩{total, number} total · {goal, number} mochi · ₩{price, number} each",
+    "submit": "Open my market",
+    "submitting": "Opening…",
+    "later": "Do this later",
+    "errors": {
+      "emailTaken": "That email is already in use.",
+      "handleTaken": "That profile address is already taken.",
+      "generic": "We couldn't open your market. Please check your inputs.",
+      "typeRequired": "Please choose a creator type.",
+      "categoryRequired": "Please choose a category.",
+      "priceMin": "Each mochi must be at least 100 KRW.",
+      "countMin": "You must issue at least 10 mochi.",
+      "totalMin": "Total issuance must be at least 50,000 KRW."
+    },
+    "typePlaceholder": "Choose a type",
+    "categoryPlaceholder": "Choose a category",
+    "categoryTypeFirst": "Choose a type first",
+    "sectionMochiHint": "Pick how much to issue. Mochi start at 100 KRW each.",
+    "presets": {
+      "s": "100K KRW",
+      "m": "500K KRW",
+      "l": "1M KRW",
+      "custom": "Custom"
+    },
+    "presetSub": "{count, number} mochi · ₩{price, number} each",
+    "customPrice": "Price per mochi (KRW)",
+    "customCount": "Number of mochi",
+    "mochiFloorHint": "At least 100 KRW each, 10 mochi, and 50,000 KRW total.",
+    "avatar": "Profile picture"
+  },
+  "creatorDashboard": {
+    "navHome": "Home",
+    "navMochi": "Mochi bonus",
+    "navItems": "Market items",
+    "navOrders": "Orders",
+    "viewPublic": "View public page ↗",
+    "welcome": "{name}'s dashboard",
+    "helpLabel": "Help",
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Manage your public profile.",
+      "button": "Settings",
+      "back": "Back to dashboard",
+      "sectionLinks": "Platform links",
+      "linkPlaceholder": "https://...",
+      "save": "Save",
+      "saving": "Saving…",
+      "saved": "Saved",
+      "links": {
+        "chzzk": "CHZZK",
+        "soop": "SOOP",
+        "youtube": "YouTube",
+        "twitch": "Twitch",
+        "discord": "Discord",
+        "fanCafe": "Fan cafe"
+      },
+      "handleHint": "themotoo.com/s/yourhandle — if you change it, another creator can take your old address.",
+      "handleChecking": "Checking…",
+      "handleAvailable": "Available",
+      "handleTaken": "That address is already taken",
+      "handleInvalid": "Use 2–20 lowercase letters, numbers or underscores"
+    },
+    "statSold": "Mochi given",
+    "statGoal": "Bonus goal",
+    "statHolders": "Fans holding mochi",
+    "statPendingOrders": "Orders to handle",
+    "statItems": "Market items",
+    "goalProgress": "{percent}% of goal",
+    "notOnboarded": "You haven't set up your mochi bonus yet.",
+    "setupMochi": "Set up your mochi bonus →",
+    "saveError": "Couldn't save. Please check your inputs.",
+    "mochi": {
+      "title": "Mochi bonus rate",
+      "subtitle": "Choose how many mochi fans get for their donations, and set a goal. It's a soft goal, so going past it is fine.",
+      "price": "Donation amount per mochi (KRW)",
+      "goal": "Bonus goal (mochi)",
+      "active": "Giving bonuses",
+      "activeOn": "Fans can donate and get mochi right now.",
+      "activeOff": "Mochi bonuses are paused.",
+      "sold": "{count} given so far",
+      "save": "Save",
+      "saved": "Saved",
+      "floorHint": "At least 100 KRW each, 10 mochi, and 50,000 KRW total.",
+      "priceMin": "The donation amount per mochi must be at least ₩100.",
+      "countMin": "You must issue at least 10 mochi.",
+      "totalMin": "The total bonus goal must be at least ₩50,000.",
+      "summaryTitle": "Bonus summary",
+      "summaryTotal": "Total bonus goal",
+      "summarySold": "Given",
+      "summaryRemaining": "Remaining",
+      "summaryPrice": "Donation per mochi",
+      "priceOnlyUp": "The amount per mochi can only go up.",
+      "priceOnlyUpHint": "You can only raise the amount per mochi. Fans who already donated aren't affected.",
+      "raiseWarning": "If you raise the amount, whatever is left at the old rate goes away and the count of mochi given starts over.",
+      "twoActions": "You can raise the goal at the same rate, or raise the amount per mochi. You can't lower the amount."
+    },
+    "items": {
+      "title": "Market items",
+      "subtitle": "Manage the items fans can use their mochi on. Fulfillment happens off-platform.",
+      "addNew": "New item",
+      "empty": "No items yet. Add your first one.",
+      "name": "Name",
+      "namePlaceholder": "e.g. Song request, handwritten letter, 1:1 call",
+      "description": "Description",
+      "descriptionPlaceholder": "Briefly describe the item (optional)",
+      "price": "Price (mochi)",
+      "type": "Type",
+      "types": {
+        "digital": "Digital / experience",
+        "access": "Access / membership",
+        "physical": "Physical goods",
+        "session": "1:1 time"
+      },
+      "stock": "Stock (leave blank for unlimited)",
+      "active": "On sale",
+      "redeemed": "{count} redeemed",
+      "stockLeft": "{count} in stock",
+      "add": "Add",
+      "save": "Save",
+      "edit": "Edit",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "cover": {
+        "label": "Cover photo (optional)"
+      },
+      "thumbnails": {
+        "label": "Thumbnail (used when there's no cover photo)",
+        "groups": {
+          "default": "Type default",
+          "participate": "Voting & input",
+          "video": "Video & clips",
+          "recognition": "Thanks & credit",
+          "goods": "Goods",
+          "time": "Time"
+        }
+      },
+      "fulfillment": {
+        "label": "How it's fulfilled",
+        "instant": "Instant",
+        "request": "Request",
+        "instantHint": "Settles the moment it's bought. (e.g. a vote)",
+        "requestHint": "Files into your orders list to handle. (e.g. a mission)"
+      },
+      "suggestions": {
+        "label": "Suggested items",
+        "hint": "Examples for your kind of work. Tap one to pre-fill the form, then edit freely before adding.",
+        "groups": {
+          "streamer_content": "Content suggestions",
+          "streamer_mission": "Stream missions & soft pledges",
+          "streamer_clip": "Video & clip content",
+          "streamer_mention": "On-stream mentions & credit",
+          "youtuber_plan": "Content suggestions & planning",
+          "youtuber_content": "Video content",
+          "youtuber_credit": "In-video mentions & credits",
+          "author_direction": "Story direction & suggestions",
+          "author_process": "Work & process reveals",
+          "author_mention": "In-work mentions & credit"
+        },
+        "items": {
+          "str_next_game_vote": {
+            "title": "Next-game vote",
+            "desc": "Help pick the game played on the next stream by vote."
+          },
+          "str_genre_vote": {
+            "title": "Content genre vote",
+            "desc": "Help choose the genre of the next content."
+          },
+          "str_indie_submit": {
+            "title": "Indie game pick",
+            "desc": "Submit an indie game you'd love to see played."
+          },
+          "str_penalty_candidate": {
+            "title": "Penalty nomination",
+            "desc": "Nominate a candidate for a stream penalty."
+          },
+          "str_mission_propose": {
+            "title": "Stream mission proposal",
+            "desc": "Propose a mission to attempt on stream."
+          },
+          "str_unseen_clip": {
+            "title": "Unreleased clip access",
+            "desc": "Watch a clip that didn't make the edit."
+          },
+          "str_behind": {
+            "title": "Behind-the-scenes video",
+            "desc": "Get a behind-the-scenes video from the stream."
+          },
+          "str_supporter_credit": {
+            "title": "Supporter credit",
+            "desc": "Your name goes on the stream's supporter list."
+          },
+          "str_live_shoutout": {
+            "title": "Live shout-out",
+            "desc": "Get a live thank-you by name on stream."
+          },
+          "yt_topic_vote": {
+            "title": "Next-topic vote",
+            "desc": "Vote on the topic of the next video."
+          },
+          "yt_idea_submit": {
+            "title": "Idea submission",
+            "desc": "Submit a video planning idea."
+          },
+          "yt_thumbnail_vote": {
+            "title": "Thumbnail vote",
+            "desc": "Help pick one of the candidate thumbnails."
+          },
+          "yt_unseen_footage": {
+            "title": "Unreleased footage",
+            "desc": "Get footage that was cut from the edit."
+          },
+          "yt_full_version": {
+            "title": "Extended / full version",
+            "desc": "Watch the extended or full-length cut."
+          },
+          "yt_making": {
+            "title": "Making-of / behind-the-scenes",
+            "desc": "Get filming and editing behind-the-scenes."
+          },
+          "yt_ending_credit": {
+            "title": "Ending-credits mention",
+            "desc": "Your name appears in the video's end credits."
+          },
+          "yt_shoutout": {
+            "title": "In-video shout-out",
+            "desc": "Get a thank-you by name in the video."
+          },
+          "au_plot_vote": {
+            "title": "Story-direction vote",
+            "desc": "Help decide the next chapter's direction by vote."
+          },
+          "au_setting_submit": {
+            "title": "Character & setting idea",
+            "desc": "Submit a character or setting idea."
+          },
+          "au_spinoff_submit": {
+            "title": "Spin-off pitch",
+            "desc": "Pitch a topic for a side story or one-shot."
+          },
+          "au_preview": {
+            "title": "Early preview",
+            "desc": "Read the next chapter before everyone else."
+          },
+          "au_sketch": {
+            "title": "Rough & sketch reveal",
+            "desc": "See work-in-progress roughs and sketches."
+          },
+          "au_note": {
+            "title": "Notes & author commentary",
+            "desc": "Get chapter notes and author commentary."
+          },
+          "au_supporter_credit": {
+            "title": "Supporter credit",
+            "desc": "Your name goes on the work's supporter list."
+          },
+          "au_character_name": {
+            "title": "Character name cameo",
+            "desc": "A minor character named after you. (rare)"
+          }
+        }
+      },
+      "fulfillmentDays": "Turnaround (days)",
+      "fulfillmentDaysHint": "Supporters see “within about N days”. Leave it blank to show nothing."
+    },
+    "orders": {
+      "title": "Orders",
+      "subtitle": "Items fans used mochi on. Mark them done after you fulfill them.",
+      "empty": "No orders yet.",
+      "colItem": "Item",
+      "colFan": "Fan",
+      "colMochi": "Mochi",
+      "colNote": "Note",
+      "colStatus": "Status",
+      "colDate": "Date",
+      "status": {
+        "pending": "Pending",
+        "fulfilled": "Done",
+        "cancelled": "Cancelled"
+      },
+      "markFulfilled": "Mark done",
+      "cancel": "Cancel & refund",
+      "due": "by {date}",
+      "overdue": "Overdue"
+    },
+    "updates": {
+      "title": "Updates",
+      "subtitle": "Share news with the fans who support you. It shows up in their home feed and on your profile.",
+      "addNew": "Write an update",
+      "nameLabel": "Title",
+      "namePlaceholder": "e.g. Next week's stream schedule",
+      "bodyLabel": "Text",
+      "bodyPlaceholder": "Write what you'd like to tell your fans.",
+      "visibilityLabel": "Who can see it",
+      "visibility": {
+        "public": "Everyone",
+        "backers": "Fans holding mochi only"
+      },
+      "publish": "Post",
+      "publishing": "Posting…",
+      "cancel": "Cancel",
+      "empty": "You haven't posted any updates yet.",
+      "delete": "Delete",
+      "deleteConfirm": "Delete this update?",
+      "chipPublic": "Everyone",
+      "chipBackers": "Fans only"
+    },
+    "supporters": {
+      "title": "Supporters",
+      "empty": "No supporters yet.",
+      "earned": "{count, number} mochi earned",
+      "balance": "{count, number} mochi held",
+      "block": "Block",
+      "unblock": "Unblock",
+      "blockedBadge": "Blocked",
+      "confirmTitle": "Block {name}?",
+      "confirmBody": "This supporter will no longer be able to donate to you or follow you, and won't appear in your supporter ranking.",
+      "confirmNote": "The {count, number} mochi they already hold stays theirs, and they can still use it in your market. Blocking stops new donations. It doesn't undo ones you've already received.",
+      "reasonLabel": "Reason (optional)",
+      "reasonPlaceholder": "e.g. Repeated inappropriate order notes",
+      "reasonHelp": "Only you can see this. The blocked supporter can't.",
+      "errors": {
+        "forbidden": "You don't have permission to do that.",
+        "notFound": "We couldn't find that supporter.",
+        "self": "You can't block yourself.",
+        "generic": "Something went wrong. Please try again shortly."
+      }
+    },
+    "settlement": {
+      "title": "Donations received",
+      "thisMonth": "This month",
+      "lastMonth": "Last month",
+      "total": "All time (excluding refunds)",
+      "refunded": "Refunded",
+      "krw": "₩{amount, number}",
+      "granted": "{count, number} mochi given",
+      "recent": "Recent donations",
+      "refundedBadge": "Refunded",
+      "notPayout": "Donations go to you directly through the payment provider. motoo doesn't hold the money or take a fee. The amounts here are what fans donated. When it reaches your bank account, and how much arrives, depends on the payment provider's payout schedule and processing fees. We'll show the payout schedule here once payments are fully connected.",
+      "preLedger": "Another ₩{amount, number} came in before we started recording each donation separately, so it isn't in the monthly figures above. It is included in the all-time total."
+    },
+    "issues": {
+      "badge": "Problem reported",
+      "replyLabel": "Reply",
+      "replyPlaceholder": "Tell them how you'll sort this out.",
+      "reply": "Send reply",
+      "replied": "Replied",
+      "escalated": "motoo is reviewing",
+      "hint": "If you cancel the order, the mochi goes straight back to the supporter.",
+      "errors": {
+        "invalid": "Please write at least 5 characters.",
+        "forbidden": "You don't have permission to do that.",
+        "notFound": "We couldn't find that report.",
+        "generic": "Something went wrong."
+      }
+    }
+  },
+  "donate": {
+    "backToProfile": "Back to profile",
+    "title": "Donate",
+    "subtitle": "You're supporting {name}. Your donation goes to them in full.",
+    "mochiRate": "1 mochi for every ₩{price, number}",
+    "amountLabel": "Donation amount",
+    "amountMaxHint": "You can donate up to ₩{max, number} at a time.",
+    "customAmount": "Other amount",
+    "bonusPreview": "This amount gets you <n>{count}</n> bonus mochi",
+    "belowMinHint": "Bonus mochi starts at ₩{price, number}",
+    "notOnSale": "This creator isn't taking donations right now.",
+    "myBalance": "My mochi",
+    "submitButton": "Donate ₩{amount, number}",
+    "submitting": "Donating…",
+    "success": "You got {count} bonus mochi!",
+    "goalProgress": "{percent}% of the bonus goal reached",
+    "disclosure": "This donation goes to the creator in full (0% motoo fee; payment processing fees not included). Mochi is a thank-you bonus for donating and is not sold. It can only be used in this creator's market and can't be transferred or resold.",
+    "disclosureLink": "Read the refund policy",
+    "followNudge": "Follow {name} to hear their news",
+    "errors": {
+      "login": "You need to log in. Please log in again.",
+      "donationClosed": "This creator isn't taking donations right now.",
+      "belowMin": "That amount is too small to get any mochi. Please enter a larger one.",
+      "quantityMax": "That's more mochi than you can get at once. Please lower the amount.",
+      "amountMax": "That's more than you can donate at once. Please lower the amount.",
+      "verifyRequired": "You need to verify your identity first. Please try again once that's done.",
+      "guardianRequired": "Under 19s need a legal guardian's consent to donate. Please record it, then try again.",
+      "tooMany": "Too many requests. Please try again shortly.",
+      "generic": "Something went wrong. Please try again shortly.",
+      "creatorUnavailable": "You can't donate to this creator right now.",
+      "blockedByCreator": "This creator isn't accepting new donations right now. You can still use the mochi you have.",
+      "emailNotVerified": "You need to confirm your email first. Please check the message we sent to the address you signed up with. It's where we'll send refund and order news."
+    },
+    "guardianCta": "Record guardian consent",
+    "emailVerifyCta": "Confirm my email"
+  },
+  "marketplace": {
+    "marketTitle": "Market",
+    "marketSubtitle": "Items you can use your mochi on.",
+    "marketEmpty": "No market items yet.",
+    "priceMochi": "{count} mochi",
+    "soldOut": "Sold out",
+    "stockLeft": "{count} left",
+    "redeem": "Use mochi",
+    "redeeming": "Processing…",
+    "redeemed": "Done! The creator will prepare it soon.",
+    "redeemedInstant": "Applied right away!",
+    "notePlaceholder": "Leave a note about your request (optional)",
+    "needMore": "You don't have enough mochi. Donate first to get more.",
+    "types": {
+      "digital": "Digital / experience",
+      "access": "Access / membership",
+      "physical": "Physical goods",
+      "session": "1:1 time"
+    },
+    "fulfillment": {
+      "instant": "Instant",
+      "request": "Request"
+    },
+    "errors": {
+      "login": "Please log in to continue.",
+      "outOfStock": "This item is sold out.",
+      "insufficient": "Not enough mochi.",
+      "generic": "We couldn't process that. Please try again shortly.",
+      "notPending": "This order has already been processed.",
+      "tooMany": "Too many requests. Please try again shortly."
+    },
+    "followNudge": "Follow {name} to hear from them",
+    "confirmTitle": "Use this item?",
+    "confirmSpend": "Spend {count} mochi",
+    "confirmRemaining": "{count} mochi left afterwards",
+    "confirmCta": "Yes, use it",
+    "confirmCancel": "Cancel",
+    "mochiUnit": "mochi",
+    "withinDays": "Within about {days, plural, one {# day} other {# days}}"
+  },
+  "myMochi": {
+    "title": "My mochi",
+    "subtitle": "The mochi you hold, by creator.",
+    "empty": "You don't hold any mochi yet.",
+    "exploreCta": "Explore creators →",
+    "balance": "{count} mochi",
+    "visit": "Go to market →",
+    "holdingsTitle": "Holdings",
+    "historyTitle": "Order history",
+    "historySubtitle": "Items you've used your mochi on.",
+    "historyEmpty": "No orders yet.",
+    "spent": "{count} mochi spent",
+    "orderStatus": {
+      "pending": "In progress",
+      "fulfilled": "Done",
+      "cancelled": "Cancelled & refunded"
+    },
+    "cancelOrder": "Cancel order",
+    "cancelling": "Cancelling…",
+    "cancelConfirmTitle": "Cancel this order?",
+    "cancelConfirmBody": "Cancelling {item} returns {count} mochi to your balance. This cannot be undone.",
+    "cancelConfirm": "Yes, cancel it",
+    "cancelKeep": "Keep it",
+    "cancelled": "Order cancelled and your mochi returned.",
+    "due": "Due by {date}",
+    "overdue": "This is past its due date"
+  },
+  "onboarding": {
+    "eyebrow": "Welcome",
+    "title": "Finish your profile to get started",
+    "subtitle": "A few quick checks before you can donate and use markets.",
+    "sectionProfile": "Profile",
+    "nickname": "Nickname",
+    "nicknamePlaceholder": "The name other fans will see",
+    "handle": "Handle",
+    "handleHint": "Your public profile address · lowercase letters, numbers, underscore",
+    "handlePlaceholder": "myhandle",
+    "handleChecking": "Checking…",
+    "handleAvailable": "Available",
+    "handleTaken": "Already taken",
+    "handleInvalid": "Use 2–20 lowercase letters, numbers, or underscores",
+    "sectionVerify": "Identity verification",
+    "verifySubtitle": "Verification is required for payments and age checks.",
+    "verifyButton": "Verify with your phone",
+    "verifying": "Verifying…",
+    "verifiedLabel": "Verified",
+    "verifiedAdult": "Adult verified",
+    "verifyDemoNote": "Demo: production verifies via a licensed provider (NICE / PASS).",
+    "sectionTerms": "Agreements",
+    "termsRequired": "(Required) I agree to the <a>Terms of Service</a> and <b>Privacy Policy</b>",
+    "marketingOptional": "(Optional) I agree to receive marketing about events and perks",
+    "submit": "Get started",
+    "submitting": "Finishing…",
+    "errors": {
+      "nicknameRequired": "Please enter a nickname.",
+      "handleRequired": "Please pick an available handle.",
+      "verifyRequired": "Please complete identity verification.",
+      "termsRequired": "Please agree to the required terms.",
+      "generic": "We couldn't finish. Please try again shortly.",
+      "duplicateIdentity": "There's already an account under this identity. Please log in to that one. If you can't get into it, contact support."
+    },
+    "agreeAll": "I agree to everything",
+    "agreeAllHint": "This includes the optional items. You can also choose them one by one below."
+  },
+  "legal": {
+    "termsTitle": "Terms of Service",
+    "privacyTitle": "Privacy Policy",
+    "placeholder": "Placeholder document for the demo. Full terms to come.",
+    "back": "Back to home",
+    "terms": {
+      "draft": true,
+      "updated": "Last updated 2026-09-09 · Draft, not yet reviewed",
+      "intro": "These terms set out the conditions for using motoo, which is run by 주식회사 모투. As an online sales intermediary, motoo provides the place where creators and users deal with each other, and does not hold payments.",
+      "sections": [
+        {
+          "title": "Article 1 (Purpose)",
+          "body": "These terms set out the rights, obligations and responsibilities of 주식회사 모투 (the “Company”) and its users in connection with the use of “motoo”, the creator market service run by the Company (themotoo.com and studio.themotoo.com, the “Service”)."
+        },
+        {
+          "title": "Article 2 (Definitions)",
+          "items": [
+            "User: a member who uses the Service under these terms.",
+            "Creator: a user who has opened their own Studio (market) and issues mochi.",
+            "Mochi: a prepaid electronic voucher given to a user as a bonus for donating to a creator, usable only in that creator's market. It is not cash, and it is not a point that can be redeemed for cash.",
+            "Market: a space for each creator where the creator lists items and users use them with mochi.",
+            "Item: a digital, experience-based or physical product or service listed in a market by a creator.",
+            "Studio: the console (studio.themotoo.com) where a creator manages their market and issuance."
+          ]
+        },
+        {
+          "title": "Article 3 (Effect and changes)",
+          "items": [
+            "These terms take effect when posted on the first screen of the Service or on a screen linked from it.",
+            "The Company may amend these terms to the extent permitted by law. It will announce the effective date and the reason for the change at least [7 days — 30 days for changes unfavorable to users] in advance."
+          ]
+        },
+        {
+          "title": "Article 4 (Membership)",
+          "items": [
+            "A user completes sign-up by registering an email address, password, nickname and unique handle, and by going through identity verification, following the procedure set by the Company.",
+            "The Company may refuse a sign-up, or later terminate the agreement, if a person used someone else's name, gave false information, or is a minor who joined without a legal guardian's consent."
+          ],
+          "note": "Identity verification currently runs as a test procedure that does not go through an official verification agency. It will be replaced by verification through an official agency when the full service launches."
+        },
+        {
+          "title": "Article 5 (Member obligations)",
+          "items": [
+            "Users must manage their account information with due care and may not transfer or lend it to a third party.",
+            "Users may use mochi only for purposes permitted by these terms and by law. They may not transfer, sell or lend mochi to others, or broker such dealings."
+          ]
+        },
+        {
+          "title": "Article 6 (The Service)",
+          "items": [
+            "The Company provides features that let creators open a market and list items, features that let users receive mochi as a bonus for donating to a creator and use it in the market, and other additional services set by the Company.",
+            "As an online sales intermediary, the Company only provides the system for dealings between creators and users. Creators are responsible for the content and fulfillment of the items they list.",
+            "Payments are processed by the payment provider designated by the Company, and the Company does not hold them itself. motoo's platform fee is 0%. The payment provider's processing fees are separate."
+          ],
+          "note": "The Service currently runs on a test payment method, so no real money moves."
+        },
+        {
+          "title": "Article 7 (Nature of mochi)",
+          "items": [
+            "Mochi is a prepaid electronic voucher given as a bonus in proportion to the amount a user donates to a creator, and can be used only in that creator's market. Mochi itself is not sold.",
+            "Mochi cannot be redeemed for cash, moved to another creator's market, or transferred or resold to others. As an exception, it may be refunded under the conditions set out in the refund and withdrawal policy.",
+            "Holding mochi does not produce any financial gain."
+          ]
+        },
+        {
+          "title": "Article 8 (Refunds)",
+          "body": "Refunds and withdrawals are governed solely by the refund and withdrawal policy, not by these terms. In short, there are three routes: mochi is restored when an order is cancelled; a donation can be withdrawn within 7 days if none of the mochi from it has been used; and refunds are made where the law requires.",
+          "note": "If this article and the refund and withdrawal policy differ, the refund and withdrawal policy prevails."
+        },
+        {
+          "title": "Article 9 (Interruption and changes)",
+          "items": [
+            "The Company may temporarily suspend all or part of the Service for system maintenance, failures or other unavoidable reasons.",
+            "If the Company ends all or a significant part of the Service, it will announce the end date and the reason at least [30 days] in advance."
+          ],
+          "note": "How unused mochi is handled when a creator stops running a market or the Company ends the Service is [under review], and will be added to these terms once decided."
+        },
+        {
+          "title": "Article 10 (Termination and restrictions)",
+          "items": [
+            "Users may end the agreement at any time through the procedure in the Service.",
+            "If a user breaches these terms or interferes with the running of the Service, the Company may restrict use or terminate the agreement after giving notice. In urgent cases, such as a breach of law, notice may be given afterwards."
+          ],
+          "note": "Closing a creator account that has a Studio is currently restricted. It will become available once the rules for markets and unused mochi are set."
+        },
+        {
+          "title": "Article 11 (Intellectual property)",
+          "body": "Intellectual property rights in works included in the Service belong to the Company or their rightful owners. Rights in content a creator uploads (item descriptions, images and so on) belong to that creator."
+        },
+        {
+          "title": "Article 12 (Prohibited conduct)",
+          "body": "Users must not do any of the following.",
+          "items": [
+            "Transfer, resell or cash out mochi, or arrange or broker any of these",
+            "Use another person's information without permission or register false information",
+            "Interfere with the normal running of the Service (unauthorized access, automated mass requests and so on)",
+            "List or deal in items that violate the law or public morals"
+          ],
+          "note": "The specific rules on which items can and cannot be listed in a market are set out in the market guidelines."
+        },
+        {
+          "title": "Article 13 (Limits of liability)",
+          "items": [
+            "As an online sales intermediary, the Company does not take part in dealings between creators and users and, in principle, is not responsible for them. This does not affect the responsibilities the law places on online sales intermediaries.",
+            "The Company is not responsible for service problems caused by natural disasters, force majeure or the user's own fault."
+          ]
+        },
+        {
+          "title": "Article 14 (Disputes and governing law)",
+          "items": [
+            "Disputes relating to these terms are governed by the laws of the Republic of Korea.",
+            "Jurisdiction over lawsuits between the Company and users is [as provided in the Civil Procedure Act — under review]."
+          ]
+        },
+        {
+          "title": "Addendum",
+          "body": "These terms apply from [effective date — to be confirmed after review]."
+        }
+      ]
+    },
+    "privacy": {
+      "draft": true,
+      "updated": "Last updated 2026-09-09 · Draft, not yet reviewed",
+      "intro": "주식회사 모투 (the “Company”) protects users' personal information in line with the Personal Information Protection Act and other applicable laws, and publishes this privacy policy so that related concerns can be handled promptly.",
+      "sections": [
+        {
+          "title": "1. What we collect and how",
+          "body": "The Company collects the following information to the extent needed to provide the Service.",
+          "items": [
+            "At sign-up (required): email, password (stored as a hash; we never keep the plain text), nickname, unique handle",
+            "At onboarding (required): identity verification results (name, year of birth, gender, whether you are an adult), whether you agreed to the terms of service and privacy policy, and when",
+            "When a minor donates (required): the legal guardian's name, relationship and contact details, and the record of consent",
+            "Optional: profile picture, whether you agree to receive marketing",
+            "When you use social login: minimal identifying information such as the email on your Google, Naver or Kakao account. If you link an account, we keep the provider's name, the provider's account identifier, that account's email and the time it was linked.",
+            "When you donate and use markets: donation amounts, mochi given and the rate used, order history and refund requests",
+            "For account management: one-time tokens for confirming your email and resetting your password (stored as hashes), and the scheduled time of account deletion",
+            "Collected automatically as you use the Service: access logs, a session cookie that keeps you logged in, IP address, and device and browser information"
+          ],
+          "note": "Payments are handled directly by the payment provider, and the Company does not collect or store payment details such as card numbers. The Service currently runs on a test payment method, so no real payment details exist. Identity verification also runs as a test procedure that does not go through an official verification agency."
+        },
+        {
+          "title": "2. Why we collect and use it",
+          "items": [
+            "To identify members and keep them logged in",
+            "To manage donations and the mochi given, held and used, and to carry out market dealings",
+            "To verify identity and record guardian consent where the law requires it, such as checking whether a user is a minor",
+            "To answer inquiries and handle disputes",
+            "To prevent misuse and keep the Service stable",
+            "To send marketing, only to users who agreed to it"
+          ]
+        },
+        {
+          "title": "3. How long we keep it",
+          "body": "We destroy your information without delay when you delete your account. As required by law, however, we keep the following for the periods shown.",
+          "items": [
+            "Records of contracts and withdrawals: 5 years (Act on the Consumer Protection in Electronic Commerce)",
+            "Records of payments and the supply of goods and services: 5 years (same Act)",
+            "Records of consumer complaints and dispute handling: 3 years (same Act)",
+            "Login records: 3 months (Protection of Communications Secrets Act)"
+          ],
+          "note": "Deleting your account does not erase it immediately. Your information is destroyed after a grace period, and logging in again during that period cancels the deletion."
+        },
+        {
+          "title": "4. Sharing with third parties",
+          "body": "The Company does not provide personal information to third parties without the user's consent, except where the law provides for it or the user has agreed in advance."
+        },
+        {
+          "title": "5. Outsourced processing",
+          "body": "The Company outsources the processing of personal information as follows in order to run the Service.",
+          "items": [
+            "Vercel Inc. — application hosting and usage statistics (processed outside Korea)",
+            "Supabase — database hosting (processed in the Seoul region)",
+            "Google, Naver, Kakao — social login authentication (only if you choose to log in that way)"
+          ],
+          "note": "The payment provider and identity verification agency will be added to this list once they are officially connected. Usage statistics do not use cookies and do not identify individuals."
+        },
+        {
+          "title": "6. Your rights and how to use them",
+          "items": [
+            "You may ask at any time to view, correct or delete your personal information, or to stop its processing.",
+            "You can do this on the Settings page or by contacting the privacy officer below. You can also download the personal information we hold as a file from the Settings page.",
+            "A legal guardian's consent is required to process the personal information of children under 14."
+          ]
+        },
+        {
+          "title": "7. How we destroy it",
+          "items": [
+            "We destroy personal information without delay once the retention period has passed or its purpose has been met and it is no longer needed.",
+            "Personal information stored as electronic files is permanently deleted in a way that cannot be recovered."
+          ]
+        },
+        {
+          "title": "8. Cookies",
+          "body": "The Company uses a session cookie to keep you logged in. It is essential to the Service: if you block it in your browser settings, you will not stay logged in and may not be able to use some features. If you choose a display language, we remember it in a cookie. We do not use cookies for advertising or for tracking users."
+        },
+        {
+          "title": "9. How we keep it safe",
+          "items": [
+            "Passwords are stored as hashes (one-way encryption) and never kept in plain text.",
+            "One-time tokens used to confirm emails and reset passwords are also stored as hashes, and stop working once they expire.",
+            "Uploads such as profile pictures are checked on the server for format and size, and are not stored unless the format is allowed.",
+            "Access to the database is limited to authenticated application servers."
+          ]
+        },
+        {
+          "title": "10. Privacy officer",
+          "body": "For inquiries, complaints or remedies relating to the processing of personal information, please contact:",
+          "items": [
+            "Name: [to be added once appointed]",
+            "Contact: junn223@gmail.com"
+          ]
+        },
+        {
+          "title": "11. Notice of changes",
+          "body": "If anything in this policy is added, removed or changed, we will announce it in the Service at least [7 days — 30 days for changes that significantly affect your rights or obligations] before it takes effect."
+        },
+        {
+          "title": "Addendum",
+          "body": "This policy applies from [effective date — to be confirmed after review]."
+        }
+      ]
+    },
+    "draftNotice": "This document is a draft that hasn't been through legal review yet. Items still to be settled are shown in square brackets, and the text may change once the review is done.",
+    "translationNotice": "This is an English translation to help you read this page. The Korean version is the official text."
+  },
+  "refund": {
+    "title": "Refund & Withdrawal Policy",
+    "updated": "Last revised: August 9, 2026",
+    "intro": "Mochi is prepaid credit used only in one creator's market, and you get it as a bonus for donating to that creator. Order cancellations and withdrawals follow the rules below.",
+    "seller": {
+      "title": "Who sells, and who holds the money",
+      "body": "Each creator is the seller of the items in their market. Your donation goes to the creator directly through a licensed payment provider, and motoo doesn't hold the money. Mochi is given as a bonus for that donation and is not sold. motoo is an online sales intermediary that only provides the place to deal, so the duty to refund lies with the creator as the seller. motoo helps with receiving and processing requests."
+    },
+    "orderCancel": {
+      "title": "1. Order cancellation — returned as mochi",
+      "body": "If a creator cancels an order you placed for a market item, the mochi spent on that order is restored to your balance in full. This is a return of mochi, not a cash refund.",
+      "note": "Instant items complete at the moment of ordering, so they cannot be cancelled."
+    },
+    "withdrawal": {
+      "title": "2. Withdrawal — within 7 days of donating",
+      "body": "If it's been no more than 7 days since you donated, and you haven't used a single mochi from that donation, you can ask to withdraw it. We return the full amount to your original payment method.",
+      "note": "If you've used even one mochi from that donation, it can no longer be withdrawn. You can keep using the rest of your mochi in the market."
+    },
+    "legalException": {
+      "title": "3. Refunds required by law",
+      "body": "Separately from the above, where the law requires a refund we process it accordingly. A payment made by a minor without their legal guardian's consent is the principal example."
+    },
+    "howTo": {
+      "contact": "Contact:",
+      "title": "4. How to ask",
+      "body": "Go to <profile>Profile > Donation history</profile> and press [Request refund] on the donation. If you can't log in, you can contact <a>support</a> instead. We'll check your donation and your reason and let you know the outcome. Once a withdrawal is confirmed, we return the money within 3 business days, the deadline set by law. Depending on your payment method, it may take a few more days to arrive."
+    },
+    "noResale": {
+      "title": "5. Transfer and resale",
+      "body": "Mochi can't be transferred or resold to anyone else, or moved between creators. Refunds are made only to the person who donated."
+    },
+    "back": "Back"
+  },
+  "creatorTaxonomy": {
+    "types": {
+      "streamer": "Streamer",
+      "youtuber": "YouTuber",
+      "author": "Author"
+    },
+    "categories": {
+      "virtual": "Virtual",
+      "game": "Game",
+      "music": "Music",
+      "daily": "Daily",
+      "study": "Study",
+      "vlog": "Vlog",
+      "education": "Education",
+      "entertainment": "Entertainment",
+      "novel": "Novel",
+      "webtoon": "Webtoon",
+      "illustration": "Illustration",
+      "essay": "Essay"
+    },
+    "allTypes": "All types",
+    "allCategories": "All categories"
+  },
+  "mochiIssuance": {
+    "presets": {
+      "s": "100K KRW",
+      "m": "500K KRW",
+      "l": "1M KRW",
+      "custom": "Custom"
+    },
+    "presetSub": "Goal of {count, number} mochi · 1 per ₩{price, number}",
+    "recommended": "Recommended",
+    "customPrice": "Donation amount per mochi (KRW)",
+    "customCount": "Bonus goal (mochi)",
+    "floorHint": "At least ₩100 per mochi, 10 mochi, and a ₩50,000 total goal.",
+    "summary": "₩{total, number} total · {goal, number} mochi · 1 per ₩{price, number}",
+    "priceOnlyUpHint": "You can only raise the amount per mochi. Fans who already donated aren't affected.",
+    "raiseWarning": "If you raise the amount, whatever is left of the old goal goes away and the count of mochi given starts over.",
+    "presetsUnavailable": "After raising the amount, use Custom to adjust the goal and rate.",
+    "errors": {
+      "priceMin": "The donation amount per mochi must be at least ₩100.",
+      "countMin": "Your goal must be at least 10 mochi.",
+      "totalMin": "The total bonus goal must be at least ₩50,000.",
+      "priceOnlyUp": "The amount per mochi can only go up."
+    }
+  },
+  "home": {
+    "greeting": "Hello, {name}",
+    "subtitle": "Your mochi and news from the creators you support, in one place.",
+    "subtitleNew": "Find a creator you like and send your first mochi.",
+    "mochiTitle": "My mochi",
+    "seeAll": "See all",
+    "balance": "{count} mochi",
+    "spend": "Use in market",
+    "findMore": "Find more creators",
+    "progressTitle": "In progress ({count})",
+    "spent": "{count} mochi used",
+    "statusPending": "In progress",
+    "newsTitle": "News from your creators",
+    "discoverTitle": "New creators",
+    "discoverTitleNew": "Recommended creators",
+    "browseAll": "Browse all creators",
+    "startTitle": "How mochi works",
+    "step1Title": "Find a creator",
+    "step1Body": "Browse and pick a creator you want to cheer on.",
+    "step2Title": "Donate",
+    "step2Body": "Donate to that creator and get mochi as a bonus.",
+    "step3Title": "Use it in their market",
+    "step3Body": "Spend mochi on that creator's items.",
+    "railTitle": "Creators you support",
+    "railTotal": "mochi across {count}",
+    "orderHistory": "Order history",
+    "affordableTitle": "You can use these right now",
+    "itemPrice": "{count} mochi",
+    "ofBalance": "/ you hold {count}",
+    "railFollowing": "Following",
+    "statusTitle": "My mochi status",
+    "discoverEmpty": "No new creators to suggest right now.",
+    "summaryMochi": "Mochi held",
+    "summaryCreators": "Creators you support",
+    "summaryPending": "Orders in progress",
+    "summaryUnit": "{count}",
+    "summaryCount": "{count}",
+    "reachTitle": "Almost there",
+    "reachShort": "{count} more mochi",
+    "historyTitle": "Past orders",
+    "historyEmpty": "No completed orders yet.",
+    "statusFulfilled": "Done",
+    "statusCancelled": "Cancelled"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Updates from the creators you support, gathered in one place.",
+    "markAllRead": "Mark all as read",
+    "empty": "No notifications yet. Follow a creator or send mochi to start hearing from them here.",
+    "push": {
+      "priceRaisedTitle": "{name} changed their mochi bonus rate",
+      "priceRaisedBody": "You now get 1 mochi for every ₩{price, number}. The mochi you already have stays the same.",
+      "newItemTitle": "{name} added a new item",
+      "orderFulfilledTitle": "{name} completed your order",
+      "orderCancelledTitle": "{name} cancelled your order and returned your mochi",
+      "newUpdateTitle": "{name} posted an update"
+    }
+  },
+  "myProfile": {
+    "title": "Profile",
+    "editProfile": "Edit profile",
+    "donationsTitle": "Donation history",
+    "donationsSubtitle": "What you donated and the mochi you got for it. If it's been no more than 7 days and you still have all the mochi from a donation, you can ask to withdraw it.",
+    "donationsEmpty": "You haven't donated yet.",
+    "donatedAmount": "₩{amount, number}",
+    "donationBonus": "+{count, number} mochi",
+    "refundStatus": {
+      "open": "Refund under review",
+      "approved": "Refund approved",
+      "rejected": "Refund declined",
+      "refunded": "Refunded"
+    }
+  },
+  "sidebar": {
+    "followingTitle": "Following",
+    "followingEmpty": "No creators followed yet."
+  },
+  "ranking": {
+    "rankOf": "#{rank} of {total}"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account.",
+    "avatarTitle": "Profile picture",
+    "avatarLabel": "Your picture",
+    "cancel": "Cancel",
+    "identityTitle": "Basic info",
+    "nicknameLabel": "Nickname",
+    "handleLabel": "@handle",
+    "handleChecking": "Checking…",
+    "handleAvailable": "Available",
+    "handleTaken": "That handle is taken",
+    "handleInvalid": "Letters, numbers, _ only, 2–20 chars",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Saved.",
+    "passwordTitle": "Password",
+    "currentPasswordLabel": "Current password",
+    "newPasswordLabel": "New password",
+    "passwordHint": "8+ characters, including a letter and a number.",
+    "changePassword": "Change password",
+    "oauthOnly": "Social login accounts have no password.",
+    "connectedAccounts": {
+      "sectionTitle": "Linked accounts",
+      "linkedAt": "Linked on {date}",
+      "linkCta": "Link",
+      "unlinkCta": "Unlink",
+      "comingSoonBadge": "Coming soon",
+      "lastMethod": "This is your only way to log in, so it can't be unlinked.",
+      "unlinkConfirmTitle": "Unlink this account?",
+      "unlinkConfirmBody": "You won't be able to log in with {provider} any more. You can link it again at any time.",
+      "unlinkConfirmCta": "Yes, unlink it",
+      "cancel": "Cancel",
+      "linkedFlash": "Your {provider} account is linked.",
+      "providerNames": {
+        "google": "Google",
+        "kakao": "Kakao",
+        "naver": "Naver"
+      },
+      "errors": {
+        "login": "You need to log in.",
+        "tooMany": "Too many requests. Please try again shortly.",
+        "lockout": "You can't unlink your only way to log in.",
+        "linkedElsewhere": "That social account is already linked to another account.",
+        "emailTaken": "Another account is already using that email.",
+        "unavailable": "That login method isn't available right now.",
+        "expired": "The link request expired. Please try again.",
+        "denied": "You cancelled linking the account.",
+        "sessionChanged": "Your login changed along the way. Please try again.",
+        "generic": "Something went wrong. Please try again shortly."
+      }
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "handleTaken": "That handle is already taken.",
+      "imageRejected": "We couldn't save that picture. Please try a smaller image.",
+      "weakPassword": "8+ characters, including a letter and a number.",
+      "wrongPassword": "Current password is incorrect."
+    },
+    "dangerTitle": "Account",
+    "dangerSubtitle": "Download your data or delete your account.",
+    "exportTitle": "Download my data",
+    "exportBody": "Your mochi holdings, orders, following list and notifications as a JSON file.",
+    "exportCta": "Download",
+    "deleteTitle": "Delete account",
+    "deleteBody": "Once requested, your account and all its data are permanently removed after {days} days. Signing back in before then cancels it.",
+    "deleteCta": "Request deletion",
+    "deleteConfirmTitle": "Delete your account?",
+    "deleteConfirmBody": "Your account and data are permanently deleted after {days} days. Signing back in before then cancels it.",
+    "deleteConfirmBalance": "Your {count} unused mochi will be deleted too, and you can't get them back.",
+    "deleteConfirmNoBalance": "You have no unspent mochi.",
+    "deleteConfirmCta": "Yes, request deletion",
+    "deleteKeep": "Keep my account",
+    "deleteScheduled": "Scheduled for deletion on {date}. Signing back in before then cancels it.",
+    "deleteErrors": {
+      "creatorAccount": "Creator accounts cannot be deleted here. Please contact support.",
+      "login": "Please log in.",
+      "generic": "We could not process that. Please try again shortly."
+    },
+    "email": {
+      "sectionTitle": "Email",
+      "current": "Current email",
+      "unverified": "This address isn't confirmed yet",
+      "unverifiedBody": "Once it's confirmed, we can send a reset link here if you forget your password.",
+      "verified": "Confirmed",
+      "resend": "Resend confirmation email",
+      "resending": "Sending…",
+      "resent": "We sent the confirmation email.",
+      "changeTitle": "Change email",
+      "newEmail": "New email",
+      "currentPassword": "Current password",
+      "changeSubmit": "Send change link",
+      "changeSubmitting": "Sending…",
+      "changeSent": "We sent a confirmation email to your new address. Open the link to finish the change.",
+      "oauthOnly": "Accounts that use social login can't change their email.",
+      "errors": {
+        "login": "You need to log in. Please log in again.",
+        "invalidEmail": "Please enter a valid email address.",
+        "wrongPassword": "Your current password is incorrect.",
+        "taken": "That email is already in use.",
+        "same": "That's the address you're using now.",
+        "tooMany": "Too many requests. Please try again shortly.",
+        "generic": "Something went wrong. Please try again shortly."
+      }
+    },
+    "marketing": {
+      "sectionTitle": "Marketing emails",
+      "label": "Email me about events, perks and other marketing. I can turn this off here at any time.",
+      "optedIn": "You'll now get marketing emails.",
+      "optedOut": "You won't get marketing emails any more.",
+      "error": "We couldn't change that. Please try again shortly."
+    },
+    "notifications": {
+      "sectionTitle": "Notifications",
+      "types": {
+        "new_item": "When a creator I support or follow adds a new item",
+        "new_update": "When a creator I support or follow posts an update",
+        "price_raised": "When a creator I support changes their mochi bonus rate"
+      },
+      "alwaysOn": "Notifications about your own orders (completed or cancelled) can't be turned off. A cancelled order puts mochi back in your balance, and we don't want that to change without telling you.",
+      "errors": {
+        "login": "You need to log in.",
+        "notMutable": "This notification can't be turned off.",
+        "generic": "We couldn't save that. Please try again shortly."
+      }
+    }
+  },
+  "imagePicker": {
+    "choose": "Choose a photo",
+    "replace": "Replace photo",
+    "remove": "Remove",
+    "processing": "Processing…",
+    "hint": "JPG, PNG or WEBP. Cropped and resized automatically before saving.",
+    "errors": {
+      "tooLarge": "That image is too large. Please choose another photo.",
+      "failed": "We couldn't read that image. Please choose another photo."
+    }
+  },
+  "admin": {
+    "title": "Operations console",
+    "subtitle": "Check creators' status and stop donations if needed.",
+    "supporters": "{count, plural, one {# supporter} other {# supporters}}",
+    "suspend": "Stop donations",
+    "confirmSuspend": "Stop",
+    "restore": "Reactivate",
+    "reasonLabel": "Reason for stopping (kept on record)",
+    "status": {
+      "pending": "Pending",
+      "approved": "Active",
+      "suspended": "Stopped"
+    },
+    "errors": {
+      "forbidden": "You don't have permission to do that.",
+      "notFound": "We couldn't find that creator.",
+      "reasonRequired": "Please enter a reason of at least 3 characters.",
+      "generic": "Something went wrong. Please try again shortly."
+    },
+    "reportsTitle": "Report queue",
+    "reportsEmpty": "No reports to handle.",
+    "reportTarget": {
+      "creator": "Creator",
+      "item": "Item",
+      "update": "Update"
+    },
+    "reportBy": "Reported by",
+    "markActioned": "Action taken",
+    "markDismissed": "Dismiss",
+    "creatorsTitle": "Creators",
+    "hideItem": "Take down item",
+    "unhideItem": "Show again",
+    "hiddenBadge": "Taken down",
+    "itemsTitle": "Reported items",
+    "refunds": {
+      "title": "Refund requests",
+      "empty": "No refund requests to handle.",
+      "amount": "₩{amount, number}",
+      "granted": "{count, number} mochi given",
+      "eligible": "Meets conditions",
+      "ineligible": "Doesn't meet conditions",
+      "approve": "Approve",
+      "reject": "Decline",
+      "markRefunded": "Mark as refunded"
+    },
+    "issues": {
+      "title": "Order disputes",
+      "empty": "No disputes for motoo to review.",
+      "reply": "Creator's reply",
+      "noReply": "No reply from the creator",
+      "close": "Mark as handled",
+      "notePlaceholder": "Describe how this was handled."
+    },
+    "invitesTitle": "Pre-launch invites",
+    "inviteLabelField": "Who it's for (creator name or handle)",
+    "inviteEmailField": "Email (optional)",
+    "inviteCreate": "Create invite link",
+    "inviteCreated": "Invite link created",
+    "inviteColWho": "Who it's for",
+    "inviteColLink": "Link",
+    "inviteColState": "Status",
+    "inviteColCreated": "Created",
+    "inviteEmpty": "No invites yet.",
+    "inviteStateRedeemed": "Signed up",
+    "inviteStateRevoked": "Revoked",
+    "inviteStatePending": "Pending",
+    "inviteRevoke": "Revoke",
+    "labelRequired": "Please say who this invite is for.",
+    "inviteNotRevocable": "This invite has already been used or revoked."
+  },
+  "report": {
+    "trigger": "Report",
+    "title": "Report this",
+    "reasonLegend": "Reason",
+    "reasons": {
+      "impersonation": "They're impersonating someone",
+      "scam": "They took mochi and didn't keep their promise",
+      "sexual": "It's sexual or inappropriate",
+      "harassment": "It's harassment or hate speech",
+      "other": "Something else"
+    },
+    "detailLabel": "Details (optional)",
+    "submit": "Send report",
+    "submitting": "Sending…",
+    "thanksTitle": "We got your report",
+    "thanksBody": "We'll look into it and act if needed. You only need to report the same thing once.",
+    "errors": {
+      "login": "You need to log in.",
+      "tooMany": "Too many reports. Please try again shortly.",
+      "generic": "We couldn't send your report. Please try again shortly."
+    }
+  },
+  "refundRequest": {
+    "cta": "Request refund",
+    "title": "Request a refund",
+    "subtitle": "This is for the ₩{amount, number} you donated to {creator}.",
+    "eligible": "This donation can be withdrawn. It's been no more than 7 days, and you still have all the mochi from it.",
+    "ineligible": {
+      "expired": "It's been more than 7 days since you donated, so the withdrawal period is over. If you have a reason recognized by law, send a request and we'll look at it individually.",
+      "spent": "You've already used some of the mochi from this donation, so it can't be withdrawn. If you have a reason recognized by law, send a request and we'll look at it individually.",
+      "alreadyRequested": "We already have a request for this donation."
+    },
+    "reasonLabel": "Reason for your request",
+    "reasons": {
+      "withdrawal": "I changed my mind — withdrawal within 7 days",
+      "legal": "A minor paid without a legal guardian's consent",
+      "other": "Another reason (please explain below)"
+    },
+    "detailLabel": "Details (optional)",
+    "detailPlaceholder": "Tell us anything that will help us check.",
+    "policyNote": "Refunds follow our <link>refund policy</link>. We'll review your request and reply to the email you signed up with.",
+    "submit": "Send request",
+    "cancel": "Never mind",
+    "status": {
+      "open": "Under review",
+      "approved": "Approved",
+      "rejected": "Declined",
+      "refunded": "Refunded"
+    },
+    "errors": {
+      "generic": "We couldn't send your request. Please try again shortly.",
+      "login": "You need to log in.",
+      "tooMany": "Too many requests. Please try again shortly.",
+      "notFound": "We couldn't find that donation.",
+      "alreadyRequested": "We already have a request for this donation."
+    }
+  },
+  "youth": {
+    "title": "Youth protection policy",
+    "updated": "Effective 2026-08-18",
+    "intro": "motoo follows the rules below so that users under 19 can use it safely. This policy lists only what motoo actually does.",
+    "basis": {
+      "title": "1. Our approach",
+      "body": "motoo is a service for supporting creators and using the bonus mochi in their markets. Younger people can use it too, but because it involves payments, we've built an age check and guardian consent into the payment flow."
+    },
+    "payment": {
+      "title": "2. Payment safeguards",
+      "body": "If identity verification shows that a user is under 19, donations don't go through unless a legal guardian's consent is on record. The block happens when the payment is processed, not just by hiding a button, so a request from a page that was already open is stopped too.",
+      "note": "A payment made by a minor without a legal guardian's consent can be cancelled under the law. In that case you can ask for a refund regardless of the 7-day withdrawal period. The details are in our refund and withdrawal policy."
+    },
+    "content": {
+      "title": "3. Protection from harmful content",
+      "body": "Anyone can report a creator's profile or market items. When a report comes in, an operator checks it and hides the item or, in serious cases, suspends the creator. A creator can't undo a hidden item, and a suspended creator can't receive new donations.",
+      "note": "We don't currently screen uploads automatically. To be clear, we rely on reports and act afterwards."
+    },
+    "report": {
+      "title": "4. How to report",
+      "body": "Use the [Report] button on the creator's page. You need to be logged in, and telling us what's wrong helps us check faster. For anything urgent, you can contact support directly."
+    },
+    "officer": {
+      "title": "5. Youth protection officer",
+      "body": "Send inquiries or reports about youth protection to the contact below. We'll add the officer's name once our business registration is complete."
+    },
+    "help": {
+      "title": "6. If you need help",
+      "body": "If you need help outside motoo, you can contact the Youth Cyber Counseling Center (dial 1388 in Korea) or the Korea Communications Standards Commission's internet harm relief center (dial 1377 in Korea). They're independent of motoo and offer support around the clock."
+    },
+    "back": "Back to home"
+  },
+  "guidelines": {
+    "title": "Market guidelines",
+    "updated": "Effective 2026-09-09",
+    "intro": "What creators can and can't sell in their market. This covers only what motoo actually checks and acts on.",
+    "scope": {
+      "title": "1. Who this applies to",
+      "body": "This policy applies to creators who open a market and to the items in it. Each creator is the seller of their items, and motoo provides the place to deal as an online sales intermediary. When a supporter uses an item with mochi, the contract is between the supporter and the creator."
+    },
+    "allowed": {
+      "title": "2. What you can sell",
+      "body": "Market items fall into four broad types. Creators decide what to list and for how much.",
+      "types": {
+        "digital": {
+          "label": "Digital and experiences",
+          "examples": "Things exchanged online, such as answers to questions, shout-outs, song requests and priority chat"
+        },
+        "access": {
+          "label": "Access",
+          "examples": "Members-only posts and streams, early releases, event entry"
+        },
+        "physical": {
+          "label": "Physical goods",
+          "examples": "Merch, signed goods, handwritten letters. The creator handles shipping"
+        },
+        "session": {
+          "label": "1:1 time",
+          "examples": "Scheduled time together, such as a short call or DMs"
+        }
+      },
+      "note": "For now, all fulfillment happens outside motoo. motoo records the order and shows its status, but doesn't ship or deliver anything."
+    },
+    "disallowed": {
+      "title": "3. What you can't sell",
+      "body": "Items like the ones below aren't allowed. If they're already listed, they may be hidden.",
+      "bans": {
+        "money": {
+          "label": "Promises to pay money back",
+          "body": "You can't list items that promise a financial gain. Mochi is a sign of support, not a way to get money back."
+        },
+        "resale": {
+          "label": "Reselling or transferring mochi",
+          "body": "You can't list items that buy, sell or hand over mochi itself. Mochi can only be used in the market of the creator who issued it."
+        },
+        "chance": {
+          "label": "Staking value on chance or draws",
+          "body": "You can't list items that give out more or less than the mochi paid based on chance, such as a mystery draw."
+        },
+        "restricted": {
+          "label": "Things the law restricts",
+          "body": "You can't list goods whose sale is restricted by law, such as alcohol, tobacco and medicine. Items that could harm younger users also fall under our youth protection policy."
+        }
+      }
+    },
+    "fulfillment": {
+      "title": "4. Keeping your promises",
+      "body": "Creators are responsible for delivering items as promised. There are two ways an item can work. “Instant” items are complete the moment a supporter uses them. “Request” items go into the order list for the creator to handle.",
+      "note": "“Request” items show how many days the creator says they'll take. That period is fixed on the order the moment it's placed. If the creator later makes it longer, promises on existing orders don't change."
+    },
+    "enforcement": {
+      "title": "5. Reports and action",
+      "body": "You can report an item or a creator. We take reports about impersonation, taking mochi without delivering, sexual content, harassment and other problems. If confirmed, we may hide the item or suspend the creator.",
+      "note": "motoo doesn't review items before they go up, and creator registration is approved automatically. We check and act after a report comes in, and this policy is the standard we use when we do."
+    },
+    "refund": {
+      "title": "6. Cancellations and refunds",
+      "body": "Cancellations and refunds are set by the refund and withdrawal policy, not by this one. If the two differ, the refund and withdrawal policy comes first.",
+      "link": "Read the refund and withdrawal policy →"
+    },
+    "help": {
+      "title": "7. Questions",
+      "body": "If you have questions about this policy or disagree with the outcome of a report, let us know."
+    },
+    "back": "Back to home"
+  },
+  "guardian": {
+    "title": "Guardian consent",
+    "subtitle": "Identity verification shows you're under 19. To donate, you need the consent of a legal guardian, such as a parent.",
+    "honesty": "For now we only record that consent was given. We plan to add a check of the guardian's own identity once our business registration is complete, and may ask you to confirm again then.",
+    "nameLabel": "Guardian's name",
+    "namePlaceholder": "e.g. Jane Kim",
+    "relationLabel": "Relationship to you",
+    "relations": {
+      "parent": "Parent",
+      "grandparent": "Grandparent",
+      "sibling": "Sibling",
+      "other": "Other legal guardian"
+    },
+    "contactLabel": "Phone number or email we can reach",
+    "contactPlaceholder": "e.g. 010-0000-0000",
+    "contactHelp": "Anywhere we can reach them if we need to confirm the consent. We won't use it for anything else.",
+    "agreeLabel": "I confirm that the guardian above has agreed to donations and payments from this account. I understand that payments may be cancelled if this isn't true.",
+    "submit": "Record consent",
+    "submitting": "Recording…",
+    "doneTitle": "Consent recorded",
+    "doneBody": "You can donate now. You can withdraw the consent at any time in Settings.",
+    "backToDonate": "Go to donate",
+    "toSettings": "Go to Settings",
+    "settingsTitle": "Guardian consent",
+    "settingsRecorded": "Consent from {name} ({relation}) was recorded on {date}.",
+    "settingsWithdraw": "Withdraw consent",
+    "settingsWithdrawn": "Consent withdrawn. Donations are restricted again.",
+    "settingsNeeded": "This account belongs to someone under 19. You need a legal guardian's consent to donate.",
+    "settingsCta": "Record consent",
+    "errors": {
+      "invalid": "Please check what you entered.",
+      "login": "You need to log in.",
+      "tooMany": "Too many requests. Please try again shortly.",
+      "verifyFirst": "Please verify your identity first.",
+      "notMinor": "This account doesn't need guardian consent.",
+      "already": "Consent is already on record.",
+      "generic": "We couldn't record that. Please try again shortly."
+    },
+    "policyLink": "Read the youth protection policy →"
+  },
+  "hideCreator": {
+    "cta": "Hide",
+    "undo": "Unhide",
+    "confirmTitle": "Hide {name}?",
+    "confirmBody": "You won't see this creator in Explore, suggestions or notifications. If you follow them, you'll unfollow them too.",
+    "confirmNote": "Your mochi and orders stay as they are. You can undo this on this page at any time.",
+    "confirm": "Hide",
+    "cancel": "Never mind",
+    "sectionTitle": "Hidden creators",
+    "empty": "You haven't hidden any creators.",
+    "sectionHelp": "Unhide a creator to see them in Explore and suggestions again."
+  },
+  "pager": {
+    "label": "Pages",
+    "prev": "← Previous",
+    "next": "Next →",
+    "current": "Page {page}"
+  },
+  "search": {
+    "title": "Search",
+    "inputLabel": "Search creators, items and updates",
+    "placeholder": "Search creators, items, updates",
+    "tooShort": "Enter at least {min, plural, one {# character} other {# characters}}.",
+    "creators": "Creators",
+    "items": "Market items",
+    "updates": "Updates",
+    "supporters": "{count, plural, one {# supporter} other {# supporters}}",
+    "price": "{count, number} mochi",
+    "viewAll": "See all results for “{q}”",
+    "noSuggestions": "No results for “{q}”",
+    "empty": {
+      "title": "No results for “{q}”",
+      "body": "Check the spelling or try different words.",
+      "cta": "Explore"
+    }
+  },
+  "orderIssue": {
+    "cta": "Report a problem",
+    "title": "Is something wrong with your order?",
+    "subtitle": "We'll ask the creator to look into your order for “{item}”.",
+    "reasonLabel": "What's the problem?",
+    "reasons": {
+      "not_delivered": "It's marked as done, but I didn't get it",
+      "not_as_described": "What I got doesn't match the description",
+      "other": "Something else"
+    },
+    "detailLabel": "Details",
+    "detailPlaceholder": "Tell us what went wrong and when.",
+    "note": "This goes straight to the creator. If their reply doesn't sort it out, you can pass it on to motoo.",
+    "submit": "Send",
+    "waiting": "Waiting for the creator to reply.",
+    "replyLabel": "Creator's reply",
+    "escalatedNote": "We've passed this on to motoo. We'll look into it and reply to the email you signed up with.",
+    "markResolved": "It's sorted",
+    "escalate": "Pass on to motoo",
+    "status": {
+      "open": "Waiting for a reply",
+      "replied": "Reply received",
+      "resolved": "Resolved",
+      "escalated": "motoo is reviewing"
+    },
+    "errors": {
+      "invalid": "Please write at least 5 characters.",
+      "login": "You need to log in.",
+      "tooMany": "Too many requests. Please try again shortly.",
+      "notFound": "We couldn't find that order.",
+      "cancelled": "This order was already cancelled, and your mochi was returned.",
+      "alreadyOpen": "You've already reported this order.",
+      "forbidden": "You don't have permission to do that.",
+      "generic": "Something went wrong. Please try again shortly."
+    }
+  },
+  "prelaunch": {
+    "eyebrow": "Launching soon",
+    "title": "We're starting with creators.",
+    "body": "motoo hasn't launched yet. For now, only creators we've contacted ourselves can sign up, using an invite link.",
+    "what": "What motoo is",
+    "whatBody": "Fans support creators directly, then spend the bonus mochi they get in that creator's market. motoo's platform fee is 0%.",
+    "flow1Title": "Donate",
+    "flow1Body": "Fans support a creator they love directly. motoo's platform fee is 0%.",
+    "flow2Title": "Bonus mochi",
+    "flow2Body": "Donating gets you that creator's mochi as a thank-you bonus.",
+    "flow3Title": "Use it in the market",
+    "flow3Body": "Swap your mochi for items in that creator's market.",
+    "perksTitle": "For creators who join early",
+    "perk1Title": "Founding badge",
+    "perk1Body": "Your profile shows a badge saying you've been here since before launch.",
+    "perk2Title": "First pick of handles",
+    "perk2Body": "Claim the @handle you want before sign-up opens to everyone.",
+    "perk3Title": "Featured on launch day",
+    "perk3Body": "We'll show you first in Explore on launch day.",
+    "perk4Title": "A direct line to us",
+    "perk4Body": "Talk to our team directly and help decide what we build first.",
+    "haveInvite": "Got an invite link? Open it to start signing up.",
+    "loginPrompt": "Already signed up?",
+    "loginCta": "Log in",
+    "contactTitle": "Want an invite?",
+    "contactBody": "If you're a creator, send us an email. We'll take a look and send you an invite link.",
+    "contactCta": "Ask for an invite",
+    "contactSubject": "motoo creator invite request",
+    "backHome": "Home",
+    "foundingBadge": "Founding creator",
+    "foundingBadgeTitle": "A creator who's been here since before launch.",
+    "joinError": {
+      "unknownTitle": "This invite link isn't valid.",
+      "unknownBody": "The link is wrong or can no longer be used. Please check the link you were sent.",
+      "revokedTitle": "This invite link has been revoked.",
+      "revokedBody": "This invite can no longer be used. Please ask the person who contacted you.",
+      "spentTitle": "This invite link has already been used.",
+      "spentBody": "Someone has already signed up with this invite. Please log in with that account.",
+      "spentLogin": "Go to login"
+    },
+    "doneEyebrow": "Setup complete",
+    "doneTitle": "You're all set.",
+    "doneBody": "We'll let you know as soon as we launch. From then on you can open your market and receive donations.",
+    "doneHandle": "Your handle",
+    "doneFounding": "You're registered as a founding creator.",
+    "doneSetupCta": "Continue creator setup",
+    "waitTitle": "We're still getting ready.",
+    "waitBody": "motoo hasn't launched yet. We'll let you know when it does.",
+    "logout": "Log out",
+    "inviteEyebrow": "Invitation",
+    "inviteTitle": "To a creator we'd love to have first",
+    "inviteBody": "motoo hasn't launched yet. For now, only people we've contacted ourselves can sign up.",
+    "inviteSingleUse": "This invite link can only be used once.",
+    "invitePerksLead": "When you join early",
+    "letterEyebrow": "Invitation",
+    "letterTitle": "You're invited to motoo",
+    "letterLead": "We're sending this only to creators we'd love to have with us before launch.",
+    "letterWhatTitle": "What motoo is",
+    "letterWhatBody": "Fans support creators directly, then spend the bonus mochi they get in that creator's market. motoo's platform fee is 0%.",
+    "letterPerksTitle": "When you join early",
+    "letterCta": "Accept and get started",
+    "letterSingleUse": "This invite link can only be used once.",
+    "letterAlready": "Already signed up?",
+    "noInviteTitle": "You need an invite link.",
+    "noInviteBody": "motoo hasn't launched yet. Please use the invite link you were sent.",
+    "resumeEyebrow": "Setup not finished",
+    "resumeTitle": "You still have some setup left.",
+    "resumeBody": "Finish your creator setup to lock in your handle and become a founding creator. Your invite is already used, so you don't need another one.",
+    "editStudio": "Edit creator profile",
+    "editStudioHint": "Handle, name, bio, category",
+    "editAccount": "Account settings",
+    "editAccountHint": "Nickname, picture, password",
+    "nudgeTitle": "Want to hear when we launch?",
+    "nudgeBody": "We can email you about the launch and creator news. You said no when you signed up, so we're asking just this once.",
+    "nudgeNote": "This is optional. Saying no won't affect how you use the service.",
+    "nudgeAccept": "Yes, email me",
+    "nudgeDecline": "No thanks",
+    "nudgeThanks": "Your choice is saved."
+  },
+  "language": {
+    "ko": "한국어",
+    "en": "English"
+  },
+  "emails": {
+    "greeting": "Hi {name},",
+    "sender": "Sent by: {from}",
+    "reset": {
+      "subject": "[motoo] Reset your password",
+      "body": "Open the link below to reset your password. It works for 30 minutes.",
+      "ignore": "If you didn't ask for this, you can ignore this email. Your password hasn't changed."
+    },
+    "verify": {
+      "subject": "[motoo] Confirm your email",
+      "body": "Open the link below to confirm your email address. It works for 24 hours.",
+      "note": "You can still use motoo without confirming. But if you forget your password, this is the only address we can send a reset link to."
+    },
+    "change": {
+      "subject": "[motoo] Confirm your new email",
+      "body": "Open the link below to use this address as the new email for your motoo account. It works for 24 hours.",
+      "ignore": "If you didn't ask for this, please ignore this email. Nothing changes unless the link is opened."
+    },
+    "changeNotice": {
+      "subject": "[motoo] Request to change your email",
+      "body": "We received a request to change your account's email to {email}.",
+      "pending": "It won't change until the confirmation link sent to the new address is opened.",
+      "warning": "If you didn't ask for this, change your password now."
+    }
+  }
+}

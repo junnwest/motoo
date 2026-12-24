@@ -5,6 +5,12 @@ For current status and open work see [`PROGRESS.md`](./PROGRESS.md); for *why* a
 the way it is see [`DECISIONS.md`](./DECISIONS.md).
 
 
+## 2026-12-24 — English version
+
+`messages/en.json` at full parity, language detection with a switcher, translated account
+emails, and the remaining hardcoded Korean moved into the catalogs. The default site title is
+now just "motoo". See DECISIONS 2026-12-24.
+
 ## 2026-09-10 — 사업자등록 lands, the legal set goes live, and email is answered by not sending it
 
 Continuation of the 09-09 test pass, working the pre-invite checklist item by

@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
 import { InlineMessage } from "@/components/ui/InlineMessage";
@@ -66,8 +66,9 @@ export function AccountSection({
     });
   }
 
+  const locale = useLocale();
   const deletionDate = scheduled
-    ? new Intl.DateTimeFormat("ko-KR", {
+    ? new Intl.DateTimeFormat(locale, {
         timeZone: "Asia/Seoul",
         year: "numeric",
         month: "long",

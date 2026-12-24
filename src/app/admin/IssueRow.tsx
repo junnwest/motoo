@@ -41,6 +41,7 @@ export function IssueRow({
   const t = useTranslations("admin.issues");
   const tr = useTranslations("orderIssue");
   const ta = useTranslations("admin");
+  const ts = useTranslations("search");
   const [note, setNote] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [pending, start] = useTransition();
@@ -53,7 +54,7 @@ export function IssueRow({
           {buyer} → {creatorName}
         </span>
         <span className="text-xs text-muted">
-          {mochiSpent}모찌 · {escalatedAt}
+          {ts("price", { count: mochiSpent })} · {escalatedAt}
         </span>
       </div>
 

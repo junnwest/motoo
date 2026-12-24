@@ -42,7 +42,11 @@
   --color-ink: #211c18; /* primary text + dark sections */
   --color-ink-2: #2c2620; /* dark section card */
   --color-body: #74695f; /* body copy on light */
-  --color-muted: #9b8d7c; /* captions, mono labels */
+  /* captions, labels. Was #9b8d7c (3.23:1 on white, 2.76:1 on panel) — under
+     AA everywhere it was used, which on 11-12px Hangul made captions the
+     hardest text in the product to read. #80725f clears AA on white (4.68:1)
+     and stays a visible step lighter than `body` (5.35:1). 2026-10-14. */
+  --color-muted: #80725f;
   --color-muted-2: #5c5246;
   --color-muted-3: #6f6356;
 
@@ -87,7 +91,9 @@
   --color-dark-text: #f2e9dd;
   --color-dark-text-2: #c9bcad;
   --color-dark-text-3: #a99c8d;
-  --color-dark-mono: #7d7164;
+  /* Was #7d7164 — 3.55:1 on ink, under AA for the footer's legal lines,
+     which are the one place it is used. #968a7c is 5.0:1. 2026-10-14. */
+  --color-dark-mono: #968a7c;
 
   /* status */
   --color-live: #e0584c;
@@ -281,6 +287,27 @@ body {
   outline-offset: 2px;
   border-radius: 4px;
 }
+
+/*
+  Above-the-fold entrance. CSS rather than GSAP on purpose: it runs from first
+  paint, while a JS entrance can only start after hydration — by which point the
+  server HTML is already on screen, so it would flash, vanish, and animate back.
+  Below the fold, <Reveal> (GSAP + ScrollTrigger) takes over. Stagger with
+  `style={{ animationDelay }}` or the `.enter-1…4` steps.
+*/
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+.enter {
+  animation: enter 560ms var(--ease-out-soft) both;
+}
+.enter-1 { animation-delay: 60ms; }
+.enter-2 { animation-delay: 120ms; }
+.enter-3 { animation-delay: 180ms; }
+.enter-4 { animation-delay: 240ms; }
 
 /* Respect reduced motion — quality floor requirement */
 @media (prefers-reduced-motion: reduce) {

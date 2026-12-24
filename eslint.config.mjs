@@ -17,6 +17,10 @@ const eslintConfig = defineConfig([
     // valid JS — it was producing two of the four long-standing lint failures
     // for code nobody maintains. Linting it never told us anything useful.
     "design-handoff/**",
+    // Third-party agent skills (installed with `npx skills add`): their helper
+    // scripts are vendored tooling, not application source, and they don't
+    // follow this repo's lint rules.
+    ".claude/**",
   ]),
 ]);
 

@@ -98,10 +98,12 @@ relative `Location` and loops. Dev: `studio.localhost:PORT`. See DECISIONS 2026-
   were real (a cascading-render effect, a misplaced eslint-disable) and were fixed rather than
   suppressed. `design-handoff/` is ignored — it is reference material, not source.
 - Money is **integer KRW**, never floats.
-- **Korean only, and no hardcoded strings** — all copy in `messages/ko.json` (next-intl).
-  `en.json` was deleted on 2026-08-07: it was maintained at full parity behind a language
-  switcher that never existed, so nobody could reach it (DECISIONS 2026-08-07). next-intl
-  stays regardless — it is what keeps copy out of components and what `check:vocab` scans.
+- **Korean and English, and no hardcoded strings** — all copy in `messages/ko.json` **and**
+  `messages/en.json` (next-intl). Korean is the source; every key needs both, and
+  `test/i18n.test.ts` fails if keys, arguments or tags drift. Same URLs for both: the language
+  comes from the switcher's cookie, else `Accept-Language` (Korean listed anywhere → Korean,
+  no header → Korean, otherwise English) — `negotiateLocale` in `src/i18n/config.ts`. Text
+  *stored* for someone else (notifications) is pinned to Korean. See DECISIONS 2026-12-24.
   Fans are **팬 / 후원자** — **백커 is retired** and `pnpm check:vocab` now fails on it
   (its `RETIRED` list, separate from the regulatory `STRICT` one). Korean headings/titles in
   narrow cards want `break-keep`, or Hangul wraps mid-word.

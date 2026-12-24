@@ -1,8 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { NextIntlClientProvider } from "next-intl";
-import { getTranslations } from "next-intl/server";
-import { defaultLocale } from "@/i18n/config";
+import { getLocale, getTranslations } from "next-intl/server";
 import { SITE_URL } from "@/lib/metadata";
 import "./globals.css";
 
@@ -41,7 +40,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       siteName: t("siteName"),
-      locale: "ko_KR",
+      locale: (await getLocale()) === "ko" ? "ko_KR" : "en_US",
       url: "/",
       title,
       description,
@@ -75,7 +74,7 @@ export default async function RootLayout({
 
   return (
     <html
-      lang={defaultLocale}
+      lang={await getLocale()}
       className="h-full antialiased"
     >
       <body className="min-h-full flex flex-col bg-cream text-ink">

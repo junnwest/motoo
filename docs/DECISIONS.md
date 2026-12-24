@@ -11,6 +11,8 @@ To pull a single entry, grep its heading with trailing context, e.g.
 
 | Date | Decision |
 | --- | --- |
+| 2026-12-24 | English is back, chosen by browser language; Korean stays the source |
+| 2026-10-14 | GSAP replaces Framer Motion; motion is feedback, never a gate on content |
 | 2026-09-10 | OAuth resolves by identity, never by a matching email |
 | 2026-09-10 | 본인인증 stays at onboarding, and a duplicate is refused rather than merged |
 | 2026-09-10 | 본인인증 stores DI, not CI, and that is what makes one-person-one-account |
@@ -110,6 +112,71 @@ To pull a single entry, grep its heading with trailing context, e.g.
 | 2026-07-08 | `FoundingMembership` table for the founding-number invariant |
 | 2026-07-08 | Prisma pinned to v6 (not v7) |
 | 2026-07-08 | Korean-first, i18n-ready; integer KRW; mock PG |
+
+## 2026-12-24 — English is back, chosen by browser language; Korean stays the source
+
+Supersedes 2026-08-07 (Korean only). That entry removed `en.json` because nothing could reach
+it; this time detection and a switcher (nav, account menu, footer) ship with the catalog.
+
+- **Browser language, not IP country.** Korean listed *anywhere* in `Accept-Language` gets
+  Korean, because many Koreans run an English OS. No header means a crawler or link-preview
+  bot, which gets Korean, so search results and KakaoTalk cards do not change.
+- **No `/en` URLs.** Consequence: search engines index the Korean version only.
+- **Policy pages are translated with a notice that the Korean text is the official one.**
+- **Notifications are stored text, pinned to Korean.** They would otherwise follow the language
+  of the creator who triggered them. Fixing it properly needs a language on `Backer`.
+- Emails follow the language of the request that triggered them.
+
+## 2026-10-14 — GSAP replaces Framer Motion; motion is feedback, never a gate on content
+
+Owner asked to keep the current design feel and improve it, with GSAP for
+motion. **One engine:** `motion` (Framer) is removed — it only ran the Modal and
+the donate success panel, and two animation libraries for that is one too many.
+All GSAP goes through `src/lib/motion.ts`, which registers plugins and mirrors
+the CSS vocabulary (`soft` = `--ease-out-soft`, `DUR.swift/settle`) so a tween and
+a `transition-*` class move alike.
+
+**Server HTML is always the final state.** Nothing is hidden in markup and
+revealed by JS. Above the fold uses the CSS `.enter` keyframes (they run from
+first paint); `<Reveal>` animates only content that starts *below* the fold, so
+nobody sees it hidden — a mount-time `from()` would paint, vanish and come back.
+Inside ConsumerShell the scroller is `#main`, not the window; `scrollerFor()`
+finds it, and a trigger pointed at the wrong one leaves content invisible
+forever. Numbers (`<CountUp>`, the donate `MochiTicker`) write to React's own
+text node, never `textContent`, or React would keep updating a detached node.
+
+**Where motion is:** header/balance figures count up; market and leaderboard
+stagger in on scroll; the donate bonus rolls between amounts; the success
+panel's mochi lands with a squash (it's a mochi — it should give a little). The
+Studio gets almost none. Reduced motion skips every tween.
+
+**Also in this pass:** `muted` #9b8d7c → #80725f (3.23:1 → 4.68:1 on white —
+captions were under AA everywhere); market item cards white instead of
+`bg-panel` (three stacked peach tints, nothing read as the thing to pick) with
+badges under the title (they squeezed it to 실시간/샤라웃); one warm tile per
+/home strip, on the balance; `{n, number}` in every 원 message (`5000원`,
+`총 200000원` were unformatted); 직접 입력 on its own row.
+
+**The pre-launch page got the same pass** (it is what invited creators actually
+see — everything above is admin-only while `PRELAUNCH=1`). CSS `.enter` cascade
+on the hero; a seamless radial glow instead of a band; a few floating mochi
+(`HeroMochis`, decoration: they render `invisible` and GSAP reveals them, with a
+pointer parallax on fine pointers only); and "motoo는 이런 서비스예요" became
+three steps (`FlowSteps`: 후원 → 모찌 보너스 → 마켓) joined by a line that draws
+itself — the order is the point, since the mochi comes *after* the donation.
+
+Then a `design-taste-frontend` audit of that page (inspector + critique). Taken:
+headline to `clamp(…,5.6vw,5rem)`, balanced; the invite instructions at body
+size in full ink with 로그인 as a real button; the logged-out pill dropped (it
+repeated the paragraph — signed-in keeps it, where it reports state); no 01/02/03
+on the flow; `dark-mono` #7d7164 → #968a7c (3.55 → 5.0:1, footer legal); legal
+text capped at 80ch; and a signed-out contact close (`contactTitle`/`contactBody`
+existed in ko.json and were never rendered — an uninvited creator had no way in)
+mailing `SUPPORT_EMAIL`. **Not taken, deliberately:** the skill's bans on
+hairlines, 1px boxes, icon cards and gradients, and its photo/video floor — those
+are this site's established look (2026-08-28), and stock imagery before there are
+real creators would be dishonest. White-on-#ff5722 is 3.2:1 for button text; that
+is the brand pairing everywhere and is a palette decision, not a page fix.
 
 ## 2026-08-29 — Pre-launch means unlaunched, not merely hidden
 

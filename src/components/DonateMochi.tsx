@@ -1,7 +1,7 @@
 "use client";
 
-import { useState, useTransition } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { useRef, useState, useTransition } from "react";
+import { gsap, useGSAP, prefersReducedMotion } from "@/lib/motion";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
@@ -67,7 +67,6 @@ export function DonateMochi({
   // stay independent), so this nudges instead.
   const [nowFollowing, setNowFollowing] = useState(!!following);
   const [followPending, startFollowTransition] = useTransition();
-  const reduceMotion = useReducedMotion();
 
   function onFollowClick() {
     startFollowTransition(async () => {
@@ -153,7 +152,10 @@ export function DonateMochi({
           <span className="mb-1.5 mt-4 block text-xs font-semibold text-muted-2">
             {t("amountLabel")}
           </span>
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
+          {/* Four presets on one row and 직접 입력 on its own: as a fifth equal
+              column it was narrower than its two-word label and wrapped to
+              직접 / 입력 at every desktop width. */}
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
             {DONATION_PRESET_AMOUNTS_KRW.map((v) => (
               <Button
                 key={v}
@@ -175,6 +177,7 @@ export function DonateMochi({
               aria-pressed={customMode}
               disabled={pending}
               onClick={() => setCustomMode(true)}
+              className="col-span-2 sm:col-span-4"
             >
               {t("customAmount")}
             </Button>
@@ -212,10 +215,21 @@ export function DonateMochi({
           )}
 
           {/* derived bonus preview */}
-          <div className="mt-4 flex items-center justify-between">
-            <span className="text-sm text-muted-2">
-              {belowMin ? "" : t("bonusPreview", { count: bonusPreview })}
-            </span>
+          <div className="mt-4 flex min-h-6 items-center">
+            {!belowMin && (
+              <span className="flex items-center gap-1.5 text-sm text-muted-2">
+                <Mochi width={16} height={12} className="text-coral-deep" />
+                {/* One inline run: as direct flex children, the sentence's
+                    text nodes each took the row's gap and the number floated
+                    between two spaces. */}
+                <span>
+                  {t.rich("bonusPreview", {
+                    count: bonusPreview,
+                    n: () => <MochiTicker value={bonusPreview} />,
+                  })}
+                </span>
+              </span>
+            )}
           </div>
           {belowMin && (
             <p className="mt-1 text-xs font-semibold text-live">
@@ -262,43 +276,25 @@ export function DonateMochi({
             )}
           </div>
 
-          {/* The one genuinely emotional moment in the product — a fan just sent
-              money to someone they like — and it used to appear as an instant
-              green rectangle. It now rises in, and the follow nudge arrives a
-              beat later so the two aren't competing for the same glance. */}
-          <AnimatePresence>
-            {success !== null && (
-              <motion.div
-                className="mt-3 rounded-md bg-sage-bg px-4 py-3"
-                initial={
-                  reduceMotion
-                    ? { opacity: 0 }
-                    : { opacity: 0, y: 6, scale: 0.98 }
-                }
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-              >
-                <p className="text-sm font-semibold text-sage">
-                  {t("success", { count: success })}
-                </p>
-                {!nowFollowing && (
-                  <motion.button
+          {success !== null && (
+            <DonationSuccess
+              message={t("success", { count: success })}
+              nudge={
+                nowFollowing ? null : (
+                  <button
                     type="button"
                     onClick={onFollowClick}
                     disabled={followPending}
+                    data-nudge
                     className="mt-2.5 flex items-center gap-1.5 rounded-md bg-white px-3 py-2 text-xs font-bold text-ink transition-colors hover:text-coral-deep disabled:opacity-60"
-                    initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 4 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.18, duration: 0.24 }}
                   >
                     <IconHeart width={14} height={14} />
                     {t("followNudge", { name: creatorName })}
-                  </motion.button>
-                )}
-              </motion.div>
-            )}
-          </AnimatePresence>
+                  </button>
+                )
+              }
+            />
+          )}
           {error && (
             <InlineMessage tone="error" className="mt-3">
               {t(`errors.${error}`)}
@@ -335,5 +331,98 @@ export function DonateMochi({
         </div>
       )}
     </div>
+  );
+}
+
+/**
+ * The one genuinely emotional moment in the product — a fan just sent money to
+ * someone they like — and it used to appear as an instant green rectangle. The
+ * panel rises in, the mochi lands with a soft squash (it is a mochi: it should
+ * give a little), and the follow nudge arrives a beat later so the two aren't
+ * competing for the same glance.
+ *
+ * Mount-time animation is fine here, unlike page content: this only ever
+ * appears after a click, never in server-rendered HTML.
+ */
+function DonationSuccess({
+  message,
+  nudge,
+}: {
+  message: string;
+  nudge: React.ReactNode;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  useGSAP(
+    () => {
+      if (prefersReducedMotion()) {
+        gsap.from(ref.current, { opacity: 0, duration: 0.2 });
+        return;
+      }
+      const tl = gsap.timeline();
+      tl.from(ref.current, { opacity: 0, y: 6, scale: 0.98, duration: 0.28 })
+        .from(
+          "[data-mochi]",
+          { y: -14, scaleY: 1.15, scaleX: 0.9, opacity: 0, duration: 0.22, ease: "power2.in" },
+          0.05,
+        )
+        .to("[data-mochi]", { scaleY: 0.78, scaleX: 1.18, duration: 0.09, ease: "power1.out" })
+        .to("[data-mochi]", { scaleY: 1, scaleX: 1, duration: 0.5, ease: "elastic.out(1.1, 0.45)" })
+        .from("[data-nudge]", { opacity: 0, y: 4, duration: 0.24 }, 0.18);
+    },
+    { scope: ref },
+  );
+
+  return (
+    <div ref={ref} className="mt-3 rounded-md bg-sage-bg px-4 py-3">
+      <p className="flex items-center gap-2 text-sm font-semibold text-sage">
+        <span data-mochi className="inline-flex origin-bottom">
+          <Mochi width={18} height={14} className="text-coral-deep" />
+        </span>
+        {message}
+      </p>
+      {nudge}
+    </div>
+  );
+}
+
+/**
+ * The bonus count, rolling from the old value to the new one when the amount
+ * changes — so switching ₩5,000 → ₩10,000 reads as "more", not as a digit
+ * swapped in place. Writes to React's own text node (see CountUp for why).
+ */
+function MochiTicker({ value }: { value: number }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const shown = useRef(value);
+
+  useGSAP(
+    () => {
+      const text = ref.current?.firstChild;
+      const from = shown.current;
+      if (!text || from === value || prefersReducedMotion()) {
+        shown.current = value;
+        return;
+      }
+      const state = { n: from };
+      text.nodeValue = String(from);
+      gsap.to(state, {
+        n: value,
+        duration: 0.45,
+        ease: "power2.out",
+        onUpdate: () => {
+          shown.current = Math.round(state.n);
+          text.nodeValue = String(shown.current);
+        },
+      });
+    },
+    // Kill the previous roll on a quick second click, or two tweens fight
+    // over the same text node.
+    { dependencies: [value], revertOnUpdate: true },
+  );
+
+  return (
+    <b ref={ref} className="font-extrabold tabular-nums text-ink">
+      {value}
+    </b>
   );
 }

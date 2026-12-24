@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PRELAUNCH } from "@/lib/prelaunch";
 import { useTranslations } from "next-intl";
 import { BrandWordmark } from "./BrandWordmark";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 import { supportMailto } from "@/lib/support";
 
 type FooterLink = {
@@ -111,6 +112,9 @@ export function Footer({
             <p className={`text-sm leading-relaxed ${c.tagline}`}>
               {variant === "creator" ? t("creatorTagline") : t("fanTagline")}
             </p>
+            <LanguageSwitcher
+              className={`mt-4 text-sm font-semibold underline ${c.links} ${c.linkHover}`}
+            />
           </div>
 
           <div className="flex flex-wrap gap-x-14 gap-y-8">
@@ -183,8 +187,11 @@ export function Footer({
         </div>
 
         <div
-          className={`mt-10 border-t pt-[18px] text-2xs leading-relaxed ${c.rule} ${c.legal}`}
+          className={`mt-10 border-t pt-[18px] text-xs leading-relaxed ${c.rule} ${c.legal}`}
         >
+          {/* The rule spans the footer; the text doesn't. Unwrapped, the legal
+              lines ran ~218 characters across a desktop window. */}
+          <p className="max-w-[80ch]">
           {/* 전자상거래법상 사업자 신원 표시. Its own line above the 중개자
               고지 because they answer different questions — who the company is,
               versus what its role in the transaction is. 전화번호 and
@@ -199,6 +206,7 @@ export function Footer({
               {t("fanDisclosure")}
             </>
           )}
+          </p>
         </div>
       </div>
     </footer>

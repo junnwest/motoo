@@ -19,7 +19,7 @@ import { getHolding } from "@/lib/mochi";
 import { isFollowing } from "@/lib/follows";
 import { getSupporterLeaderboard } from "@/lib/ranking";
 import { getHiddenStreamerIds } from "@/lib/blocks";
-import { formatCount } from "@/lib/format";
+import { CountUp } from "@/components/ui/CountUp";
 import { isCreatorType, ALL_CATEGORIES } from "@/lib/creatorTaxonomy";
 
 /**
@@ -142,9 +142,14 @@ export default async function StreamerProfilePage({
   ].filter((l) => l.href);
 
   const headlineStats = [
-    { value: `${leaderboard.totalSupporters}`, label: t("backers") },
     {
-      value: formatCount(leaderboard.totalMochiEarned),
+      value: leaderboard.totalSupporters,
+      format: "plain" as const,
+      label: t("backers"),
+    },
+    {
+      value: leaderboard.totalMochiEarned,
+      format: "compact" as const,
       label: t("totalMochi"),
     },
   ];
@@ -236,7 +241,7 @@ export default async function StreamerProfilePage({
                 className="rounded-lg bg-white/70 px-5 py-3 text-center lg:min-w-[116px]"
               >
                 <div className="text-xl font-extrabold tracking-[-0.02em]">
-                  {s.value}
+                  <CountUp value={s.value} format={s.format} />
                 </div>
                 <div className="mt-0.5 text-xs text-muted">{s.label}</div>
               </div>

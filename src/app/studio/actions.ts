@@ -29,6 +29,14 @@ import {
 } from "@/lib/creatorTaxonomy";
 
 /**
+ * Notification text is stored as written, so it must not follow the language
+ * of the creator who happens to trigger it: a creator using the site in English
+ * would send English notices to Korean fans. Pinned to Korean until accounts
+ * record a language of their own.
+ */
+const PUSH_COPY = { locale: "ko", namespace: "notifications.push" } as const;
+
+/**
  * Server actions for the creator dashboard.
  *
  * Authorization rule: every action resolves the caller's own creator profile via
@@ -104,7 +112,7 @@ export async function updateIssuance(input: {
     // Best-effort, after the write commits — a notify() failure must never
     // undo the rate change or fail this action (see src/lib/notify.ts).
     if (rateRaised) {
-      const tn = await getTranslations("notifications.push");
+      const tn = await getTranslations(PUSH_COPY);
       const holderIds = await getHolderBackerIds(creator.id);
       await notifyMany(holderIds, {
         type: "price_raised",
@@ -388,7 +396,7 @@ export async function upsertItem(input: {
       // Only a genuinely new item announces — editing an existing one (the `id`
       // branch above) would otherwise re-notify on every typo fix.
       if (active) {
-        const tn = await getTranslations("notifications.push");
+        const tn = await getTranslations(PUSH_COPY);
         const stakeholderIds = await getStakeholderBackerIds(creator.id);
         await notifyMany(stakeholderIds, {
           type: "new_item",
@@ -452,7 +460,7 @@ export async function fulfill(orderId: string): Promise<ActionResult> {
     // Best-effort, after the tested transaction in mochi.ts has already
     // committed — see src/lib/notify.ts.
     const [tn, item] = await Promise.all([
-      getTranslations("notifications.push"),
+      getTranslations(PUSH_COPY),
       prisma.marketplaceItem.findUnique({
         where: { id: order.itemId },
         select: { title: true },
@@ -482,7 +490,7 @@ export async function cancel(orderId: string): Promise<ActionResult> {
     revalidatePath(DASHBOARD);
 
     const [tn, item] = await Promise.all([
-      getTranslations("notifications.push"),
+      getTranslations(PUSH_COPY),
       prisma.marketplaceItem.findUnique({
         where: { id: order.itemId },
         select: { title: true },
@@ -539,7 +547,7 @@ export async function createUpdate(input: {
 
     // Best-effort, after the write — same rule as every other notify() call
     // here: a failed notification must never undo the thing it announces.
-    const tn = await getTranslations("notifications.push");
+    const tn = await getTranslations(PUSH_COPY);
     const stakeholderIds = await getStakeholderBackerIds(creator.id);
     await notifyMany(stakeholderIds, {
       type: "new_update",

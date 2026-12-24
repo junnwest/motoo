@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { TranslationNotice } from "@/components/TranslationNotice";
 
 /**
  * One section of a legal document — a 조 of the 약관, or a 항 of the 방침.
@@ -95,6 +96,7 @@ export async function LegalDocument({ doc }: { doc: "terms" | "privacy" }) {
                 {updated}
               </p>
             ) : null}
+            <TranslationNotice />
             {isDraft ? (
               <p className="mt-5 break-keep border border-line-2 bg-panel px-4 py-3 text-sm leading-relaxed text-body">
                 {t("draftNotice")}

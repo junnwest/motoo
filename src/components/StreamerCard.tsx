@@ -38,7 +38,7 @@ export function StreamerCard({ streamer }: { streamer: StreamerCardData }) {
               {streamer.displayName}
             </div>
             <div className="text-2xs text-muted">
-              {facet} · {streamer.avgViewers}명
+              {facet} · {t("avgViewers", { count: streamer.avgViewers })}
             </div>
           </div>
         </div>

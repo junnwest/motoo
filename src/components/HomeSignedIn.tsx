@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { Mochi } from "@/components/Mochi";
+import { CountUp } from "@/components/ui/CountUp";
+import { Reveal } from "@/components/ui/Reveal";
 import { CreatorCover } from "@/components/CreatorCover";
 import { ItemThumbnail } from "@/components/ItemThumbnail";
 import { Section } from "@/components/ui/Section";
@@ -19,7 +21,7 @@ import {
   getUpdatesForBacker,
 } from "@/lib/home";
 import { getMyRankings } from "@/lib/ranking";
-import { formatCount, formatKstDate } from "@/lib/format";
+import { formatKstDate } from "@/lib/format";
 
 /**
  * The signed-in app home's own content — a single column now. Nav, the left
@@ -90,13 +92,16 @@ export async function HomeSignedIn({
           extra queries — and it gives the column a headline that uses the full
           width instead of starting straight into cards. */}
       {hasMochi && (
-        <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
+        // Three across at every width: on phones a 2-column grid left the
+        // third figure alone on its own row, reading as an afterthought.
+        <div className="mt-7 grid grid-cols-3 gap-2 sm:gap-4">
           <SummaryTile
+            highlight
             label={t("summaryMochi")}
             value={
               <span className="flex items-center gap-1.5">
                 <Mochi width={18} height={14} className="text-coral-deep" />
-                {formatCount(totalMochi)}
+                <CountUp value={totalMochi} format="compact" />
               </span>
             }
           />
@@ -163,7 +168,7 @@ export async function HomeSignedIn({
             {/* Spend: what this balance actually buys, right now. */}
             {affordable.length > 0 && (
               <Section title={t("affordableTitle")}>
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 2xl:grid-cols-3">
+                <Reveal className="grid grid-cols-1 gap-4 sm:grid-cols-2 2xl:grid-cols-3">
                   {affordable.map(({ item, streamer, balance }) => (
                     // Flat, bordered, no shadow — one step below the balance
                     // cards above, which is the whole point of the distinction.
@@ -194,7 +199,7 @@ export async function HomeSignedIn({
                       </span>
                     </Link>
                   ))}
-                </div>
+                </Reveal>
               </Section>
             )}
 
@@ -204,7 +209,7 @@ export async function HomeSignedIn({
                 directly under what you can already afford. */}
             {outOfReach.length > 0 && (
               <Section title={t("reachTitle")}>
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 2xl:grid-cols-3">
+                <Reveal className="grid grid-cols-1 gap-4 sm:grid-cols-2 2xl:grid-cols-3">
                   {outOfReach.map(({ item, streamer, shortfall }) => (
                     <Link
                       key={item.id}
@@ -230,7 +235,7 @@ export async function HomeSignedIn({
                       </span>
                     </Link>
                   ))}
-                </div>
+                </Reveal>
               </Section>
             )}
 
@@ -415,14 +420,20 @@ function Step({
 function SummaryTile({
   label,
   value,
+  highlight = false,
 }: {
   label: string;
   value: React.ReactNode;
+  /** The balance — the reason this page exists — gets the page's one warm
+   *  tint, so the eye lands on it before the two counts beside it. */
+  highlight?: boolean;
 }) {
   return (
-    <div className="rounded-lg bg-card px-5 py-4">
-      <div className="text-xs font-semibold text-muted-2">{label}</div>
-      <div className="mt-1 text-xl font-extrabold tracking-[-0.02em] text-ink">
+    <div
+      className={`rounded-lg px-3 py-3 sm:px-5 sm:py-4 ${highlight ? "bg-panel" : "bg-card"}`}
+    >
+      <div className="text-xs font-semibold text-muted-2 break-keep">{label}</div>
+      <div className="mt-1 text-lg font-extrabold tracking-[-0.02em] text-ink tabular-nums sm:text-xl">
         {value}
       </div>
     </div>

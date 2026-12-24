@@ -1,5 +1,6 @@
 "use server";
 
+import { currentLocale } from "@/i18n/current";
 import { z } from "zod";
 import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
@@ -35,7 +36,7 @@ export async function resendVerificationAction(): Promise<
     return { ok: false, error: "tooMany" };
   }
 
-  await sendVerificationEmail(backer.id, await origin());
+  await sendVerificationEmail(backer.id, await origin(), await currentLocale());
   return { ok: true };
 }
 
@@ -75,6 +76,7 @@ export async function changeEmailAction(
     backer.id,
     parsed.data.newEmail,
     await origin(),
+    await currentLocale(),
   );
   if (!res.ok) return { ok: false, error: res.error };
 

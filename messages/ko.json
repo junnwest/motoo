@@ -4,7 +4,7 @@
   },
   "meta": {
     "siteName": "motoo",
-    "title": "motoo — 좋아하는 크리에이터를 모찌로 응원하세요",
+    "title": "motoo",
     "description": "크리에이터를 직접 후원하고, 보너스로 받은 모찌를 그 크리에이터의 마켓에서 사용하세요. 응원한 만큼 가까워지는 가장 따뜻한 방법.",
     "ogTagline": "크리에이터를 직접 후원하고, 받은 모찌를 그 크리에이터의 마켓에서 쓰세요.",
     "ogFee": "모투 중개 수수료 0%",
@@ -267,7 +267,23 @@
     "testimonialMeta": "버추얼 · 평균 시청자 120명",
     "finalCtaTitle": "지금, 나만의 마켓을 열어보세요.",
     "finalCtaBody": "신청은 5분, 승인 후 바로 모찌를 발행할 수 있어요.",
-    "finalCtaFans": "후원자이신가요? ↗"
+    "finalCtaFans": "후원자이신가요? ↗",
+    "mock": {
+      "handle": "@크리에이터A",
+      "name": "크리에이터A",
+      "market": "나의 마켓",
+      "price": "{price, number}원",
+      "item1": "실시간 샤라웃",
+      "item2": "멤버 전용 포스트",
+      "item3": "노래 신청",
+      "support": "+312 응원",
+      "payout": "✓ 직접 정산",
+      "logo1": "채널 ◆ 로고",
+      "logo2": "STUDIO·KR",
+      "logo3": "버추얼랩",
+      "logo4": "MCN ❉",
+      "logo5": "게임존"
+    }
   },
   "explore": {
     "eyebrow": "발견",
@@ -295,7 +311,8 @@
       "cta": "필터 초기화"
     },
     "resultCount": "{count}명의 크리에이터",
-    "filterType": "유형"
+    "filterType": "유형",
+    "avgViewers": "{count, number}명"
   },
   "profile": {
     "backers": "후원자",
@@ -540,7 +557,7 @@
     "mochiPrice": "모찌 1개 가격 (원)",
     "mochiGoal": "발행 목표 수량",
     "mochiGoalHint": "목표일 뿐, 넘겨도 괜찮아요. 예: 100개 × 200원 = 20,000원",
-    "goalSummary": "총 {total}원 · 모찌 {goal}개 · 개당 {price}원",
+    "goalSummary": "총 {total, number}원 · 모찌 {goal, number}개 · 개당 {price, number}원",
     "submit": "마켓 열기",
     "submitting": "여는 중…",
     "later": "나중에 하기",
@@ -564,7 +581,7 @@
       "l": "100만원",
       "custom": "직접 설정"
     },
-    "presetSub": "모찌 {count}개 · 개당 {price}원",
+    "presetSub": "모찌 {count, number}개 · 개당 {price, number}원",
     "customPrice": "모찌 1개 가격 (원)",
     "customCount": "발행 수량 (개)",
     "mochiFloorHint": "개당 100원 이상 · 10개 이상 · 총 5만원 이상 발행할 수 있어요.",
@@ -900,15 +917,15 @@
     "backToProfile": "프로필로 돌아가기",
     "title": "후원하기",
     "subtitle": "{name} 님을 후원해요. 후원한 금액은 크리에이터에게 그대로 전달돼요.",
-    "mochiRate": "{price}원마다 모찌 1개",
+    "mochiRate": "{price, number}원마다 모찌 1개",
     "amountLabel": "후원 금액",
     "amountMaxHint": "한 번에 최대 {max, number}원까지 후원할 수 있어요.",
     "customAmount": "직접 입력",
-    "bonusPreview": "이 금액이면 모찌 {count}개를 보너스로 받아요",
-    "belowMinHint": "{price}원부터 모찌 보너스를 받을 수 있어요",
+    "bonusPreview": "이 금액이면 모찌 <n>{count}</n>개를 보너스로 받아요",
+    "belowMinHint": "{price, number}원부터 모찌 보너스를 받을 수 있어요",
     "notOnSale": "지금은 후원을 받지 않아요.",
     "myBalance": "내 모찌 잔액",
-    "submitButton": "{amount}원 후원하기",
+    "submitButton": "{amount, number}원 후원하기",
     "submitting": "후원하는 중…",
     "success": "모찌 {count}개를 보너스로 받았어요!",
     "goalProgress": "보너스 목표의 {percent}% 달성",
@@ -1229,7 +1246,7 @@
         },
         {
           "title": "8. 쿠키의 설치·운영 및 거부",
-          "body": "회사는 로그인 상태 유지를 위해 세션 쿠키를 사용합니다. 이는 서비스 이용에 필수적인 쿠키로, 브라우저 설정에서 거부하면 로그인이 유지되지 않아 서비스 이용에 제한이 있을 수 있습니다. 광고나 이용자 추적을 목적으로 하는 쿠키는 사용하지 않습니다."
+          "body": "회사는 로그인 상태 유지를 위해 세션 쿠키를 사용합니다. 이는 서비스 이용에 필수적인 쿠키로, 브라우저 설정에서 거부하면 로그인이 유지되지 않아 서비스 이용에 제한이 있을 수 있습니다. 표시 언어를 직접 선택한 경우에는 그 선택을 쿠키에 저장합니다. 광고나 이용자 추적을 목적으로 하는 쿠키는 사용하지 않습니다."
         },
         {
           "title": "9. 개인정보의 안전성 확보조치",
@@ -1258,7 +1275,8 @@
         }
       ]
     },
-    "draftNotice": "이 문서는 아직 법률 검토를 마치지 않은 초안이에요. 확정되지 않은 항목은 대괄호로 표시했고, 검토가 끝나면 내용이 바뀔 수 있어요."
+    "draftNotice": "이 문서는 아직 법률 검토를 마치지 않은 초안이에요. 확정되지 않은 항목은 대괄호로 표시했고, 검토가 끝나면 내용이 바뀔 수 있어요.",
+    "translationNotice": "한국어 원문이 기준이에요. 번역본은 이해를 돕기 위한 것이에요."
   },
   "refund": {
     "title": "환불 · 청약철회 정책",
@@ -1323,12 +1341,12 @@
       "l": "100만원",
       "custom": "직접 설정"
     },
-    "presetSub": "모찌 {count}개 목표 · {price}원당 1개",
+    "presetSub": "모찌 {count, number}개 목표 · {price, number}원당 1개",
     "recommended": "추천",
     "customPrice": "모찌 1개당 후원 금액 (원)",
     "customCount": "보너스 목표 수량 (개)",
     "floorHint": "개당 100원 이상 · 10개 이상 · 총 5만원 이상 목표로 설정할 수 있어요.",
-    "summary": "총 {total}원 · 모찌 {goal}개 · {price}원당 1개",
+    "summary": "총 {total, number}원 · 모찌 {goal, number}개 · {price, number}원당 1개",
     "priceOnlyUpHint": "비율은 올리기만 할 수 있어요. 이미 후원한 팬은 영향을 받지 않아요.",
     "raiseWarning": "비율을 올리면 이전 비율의 남은 목표는 사라지고, 지급 집계가 새로 시작돼요.",
     "presetsUnavailable": "비율을 올린 뒤에는 직접 설정으로 수량·비율을 조정하세요.",
@@ -1908,6 +1926,12 @@
     "body": "motoo는 아직 정식 출시 전이에요. 지금은 저희가 직접 연락드린 크리에이터만 초대 링크로 가입할 수 있어요.",
     "what": "motoo는 이런 서비스예요",
     "whatBody": "팬이 크리에이터를 직접 후원하고, 후원 보너스로 받은 모찌를 그 크리에이터의 마켓에서 쓰는 곳이에요. 모투 중개 수수료는 0%예요.",
+    "flow1Title": "후원",
+    "flow1Body": "팬이 좋아하는 크리에이터를 직접 후원해요. 모투 중개 수수료는 0%예요.",
+    "flow2Title": "모찌 보너스",
+    "flow2Body": "후원하면 그 크리에이터의 모찌를 감사의 보너스로 받아요.",
+    "flow3Title": "마켓에서 사용",
+    "flow3Body": "받은 모찌는 그 크리에이터의 마켓에서 아이템으로 바꿔 써요.",
     "perksTitle": "먼저 함께하는 크리에이터에게",
     "perk1Title": "파운딩 배지",
     "perk1Body": "프로필에 정식 출시 전부터 함께한 크리에이터라는 배지가 표시돼요.",
@@ -1921,7 +1945,9 @@
     "loginPrompt": "이미 가입하셨나요?",
     "loginCta": "로그인",
     "contactTitle": "초대를 받고 싶으신가요?",
-    "contactBody": "크리에이터로 활동하고 계신다면 아래로 연락 주세요.",
+    "contactBody": "크리에이터로 활동하고 계신다면 메일로 연락 주세요. 확인 후 초대 링크를 보내드릴게요.",
+    "contactCta": "초대 문의하기",
+    "contactSubject": "motoo 크리에이터 초대 문의",
     "backHome": "홈으로",
     "foundingBadge": "파운딩 크리에이터",
     "foundingBadgeTitle": "정식 출시 전부터 함께한 크리에이터예요.",
@@ -1972,5 +1998,34 @@
     "nudgeAccept": "네, 받을게요",
     "nudgeDecline": "괜찮아요",
     "nudgeThanks": "알림 설정을 저장했어요."
+  },
+  "language": {
+    "ko": "한국어",
+    "en": "English"
+  },
+  "emails": {
+    "greeting": "{name}님, 안녕하세요.",
+    "sender": "보낸 사람: {from}",
+    "reset": {
+      "subject": "[motoo] 비밀번호 재설정",
+      "body": "비밀번호를 재설정하려면 아래 링크를 열어주세요. 30분 안에 사용해야 해요.",
+      "ignore": "본인이 요청한 것이 아니라면 이 메일은 무시하셔도 괜찮아요. 비밀번호는 그대로예요."
+    },
+    "verify": {
+      "subject": "[motoo] 이메일 주소 확인",
+      "body": "아래 링크를 열어 이메일 주소를 확인해 주세요. 24시간 안에 사용해야 해요.",
+      "note": "확인하지 않아도 motoo는 그대로 이용할 수 있어요. 다만 비밀번호를 잊었을 때 이 주소로만 재설정 링크를 보낼 수 있어요."
+    },
+    "change": {
+      "subject": "[motoo] 새 이메일 주소 확인",
+      "body": "이 주소를 motoo 계정의 새 이메일로 사용하려면 아래 링크를 열어주세요. 24시간 안에 사용해야 해요.",
+      "ignore": "본인이 요청한 것이 아니라면 이 메일은 무시해 주세요. 링크를 열기 전까지는 아무것도 바뀌지 않아요."
+    },
+    "changeNotice": {
+      "subject": "[motoo] 이메일 주소 변경 요청",
+      "body": "계정 이메일을 {email} (으)로 변경해 달라는 요청이 접수됐어요.",
+      "pending": "새 주소에서 확인 링크를 열기 전까지는 변경되지 않아요.",
+      "warning": "본인이 요청한 것이 아니라면 지금 비밀번호를 변경해 주세요."
+    }
   }
 }

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { TranslationNotice } from "@/components/TranslationNotice";
 import { SUPPORT_EMAIL, supportMailto } from "@/lib/support";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -48,6 +49,7 @@ export default async function RefundPage() {
         <p className="mt-2 text-2xs tabular-nums tracking-[0.04em] text-muted">
           {t("updated")}
         </p>
+        <TranslationNotice />
         <p className="mt-6 break-keep text-base leading-relaxed text-body">
           {t("intro")}
         </p>

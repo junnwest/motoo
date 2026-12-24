@@ -79,22 +79,22 @@ export default async function CreatorLandingPage() {
             <div className="absolute left-6 right-2 top-8 rotate-[-2deg]">
               <div className="rounded-2xl border border-line-2 bg-white p-6 shadow-float">
                 <div className="mb-[18px] flex items-center gap-3">
-                  <Avatar name="크리에이터A" size={46} />
+                  <Avatar name={t("mock.name")} size={46} />
                   <div className="flex-1">
-                    <div className="text-lg font-extrabold">@크리에이터A</div>
+                    <div className="text-lg font-extrabold">{t("mock.handle")}</div>
                     <div className="text-2xs text-muted">
-                      나의 마켓
+                      {t("mock.market")}
                     </div>
                   </div>
                   <div className="flex items-center gap-1.5 rounded-full bg-coral-chip px-3 py-1.5 text-xs font-bold text-coral-deep">
-                    <Mochi width={14} height={11} className="text-coral-deep" /> 200원
+                    <Mochi width={14} height={11} className="text-coral-deep" /> {t("mock.price", { price: 200 })}
                   </div>
                 </div>
                 <div className="flex flex-col gap-2.5">
                   {[
-                    { title: "실시간 샤라웃", price: 3 },
-                    { title: "멤버 전용 포스트", price: 10 },
-                    { title: "노래 신청", price: 5 },
+                    { title: t("mock.item1"), price: 3 },
+                    { title: t("mock.item2"), price: 10 },
+                    { title: t("mock.item3"), price: 5 },
                   ].map((item) => (
                     <div
                       key={item.title}
@@ -112,10 +112,10 @@ export default async function CreatorLandingPage() {
               </div>
             </div>
             <div className="absolute right-0 top-0 flex animate-[floaty_5s_ease-in-out_infinite] items-center gap-2 rounded-full bg-ink px-[15px] py-[10px] text-sm font-bold text-cream shadow-float">
-              <Mochi width={18} height={14} className="text-coral-deep" /> +312 응원
+              <Mochi width={18} height={14} className="text-coral-deep" /> {t("mock.support")}
             </div>
             <div className="absolute bottom-4 left-0 flex items-center gap-2 rounded-full bg-sage px-[15px] py-[10px] text-sm font-bold text-white shadow-float">
-              ✓ 직접 정산
+              {t("mock.payout")}
             </div>
           </div>
         </div>
@@ -127,12 +127,12 @@ export default async function CreatorLandingPage() {
           {t("proofStrip")}
         </span>
         <div className="flex flex-1 items-center justify-around gap-10 opacity-55">
-          {["채널 ◆ 로고", "STUDIO·KR", "버추얼랩", "MCN ❉", "게임존"].map((l) => (
+          {(["logo1", "logo2", "logo3", "logo4", "logo5"] as const).map((l) => (
             <span
               key={l}
               className="hidden whitespace-nowrap text-xl font-extrabold tracking-[-0.03em] sm:inline"
             >
-              {l}
+              {t(`mock.${l}`)}
             </span>
           ))}
         </div>
@@ -263,7 +263,7 @@ export default async function CreatorLandingPage() {
             {t("testimonial")}
           </blockquote>
           <div className="mt-[34px] flex items-center gap-[14px]">
-            <Avatar name="크리에이터A" size={52} />
+            <Avatar name={t("mock.name")} size={52} />
             <div>
               <div className="text-lg font-bold text-cream">
                 {t("testimonialName")}

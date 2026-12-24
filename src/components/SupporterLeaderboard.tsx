@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Avatar } from "@/components/ui/Placeholder";
 import { Mochi } from "@/components/Mochi";
+import { Reveal } from "@/components/ui/Reveal";
 import { formatCount } from "@/lib/format";
 import type { LeaderboardEntry } from "@/lib/ranking";
 
@@ -38,7 +39,7 @@ export async function SupporterLeaderboard({
         // fill is gone in favour of hairlines, which lets the top three carry
         // the emphasis instead: #1 gets the solid coral badge and a larger
         // avatar, #2 and #3 the tinted badge, everyone below a plain numeral.
-        <ul className="mt-4 divide-y divide-line-2">
+        <Reveal as="ul" stagger={0.035} className="mt-4 divide-y divide-line-2">
           {entries.map((e) => {
             const lead = e.rank === 1;
             return (
@@ -73,7 +74,7 @@ export async function SupporterLeaderboard({
               </li>
             );
           })}
-        </ul>
+        </Reveal>
       )}
     </section>
   );

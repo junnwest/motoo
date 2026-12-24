@@ -241,11 +241,13 @@ export default async function CreatorDashboardHome() {
                 <dl className="flex flex-1 flex-col justify-between gap-2.5 text-sm">
                   <SummaryRow
                     label={t("mochi.summaryPrice")}
-                    value={`${issuance.pricePerMochiKrw.toLocaleString("ko-KR")}원`}
+                    value={t("settlement.krw", { amount: issuance.pricePerMochiKrw })}
                   />
                   <SummaryRow
                     label={t("mochi.summaryTotal")}
-                    value={`${(issuance.pricePerMochiKrw * issuance.goalQuantity).toLocaleString("ko-KR")}원`}
+                    value={t("settlement.krw", {
+                      amount: issuance.pricePerMochiKrw * issuance.goalQuantity,
+                    })}
                   />
                   <SummaryRow
                     label={t("mochi.summarySold")}

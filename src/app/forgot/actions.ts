@@ -1,5 +1,6 @@
 "use server";
 
+import { currentLocale } from "@/i18n/current";
 import { z } from "zod";
 import { headers } from "next/headers";
 import { checkRateLimit } from "@/lib/rateLimit";
@@ -42,7 +43,11 @@ export async function requestResetAction(
   const h = await headers();
   const host = h.get("x-forwarded-host") ?? h.get("host") ?? "localhost:3000";
   const proto = h.get("x-forwarded-proto") ?? "http";
-  await requestPasswordReset(email, `${proto}://${host}`);
+  await requestPasswordReset(
+    email,
+    `${proto}://${host}`,
+    await currentLocale(),
+  );
 
   return { ok: true };
 }

@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { CreatorBadge } from "./CreatorBadge";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 
 export type MenuItem = { label: string; href: string };
 
@@ -97,6 +98,10 @@ export function UserMenu({
                 {it.label}
               </Link>
             ))}
+            <LanguageSwitcher
+              role="menuitem"
+              className="block w-full px-4 py-2 text-left text-sm font-medium text-ink transition hover:bg-cream-warm"
+            />
           </div>
 
           <div className="border-t border-line py-1.5">

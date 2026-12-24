@@ -2,6 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
+import { Reveal } from "@/components/ui/Reveal";
 import { useTranslations } from "next-intl";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { Mochi } from "@/components/Mochi";
@@ -60,7 +61,7 @@ export function MarketplaceSection({
           {t("marketEmpty")}
         </p>
       ) : (
-        <div className="mt-6 grid grid-cols-1 gap-4 xl:grid-cols-2">
+        <Reveal className="mt-6 grid grid-cols-1 gap-4 xl:grid-cols-2">
           {items.map((item) => (
             <ItemCard
               key={item.id}
@@ -70,7 +71,7 @@ export function MarketplaceSection({
               item={item}
             />
           ))}
-        </div>
+        </Reveal>
       )}
     </section>
   );
@@ -121,7 +122,11 @@ function ItemCard({
   }
 
   return (
-    <div className="flex flex-col overflow-hidden rounded-lg border border-line-2 bg-panel">
+    // White, not `bg-panel`: the market box is white and the creator band above
+    // it is warm, so a peach card here made three stacked tints of the same
+    // hue and nothing read as the thing to pick. A white card with a hairline
+    // separates by edge instead, and the hover border says it's actionable.
+    <div className="flex flex-col overflow-hidden rounded-lg border border-line-2 bg-card transition-colors duration-[var(--duration-swift)] hover:border-coral/40">
       {item.coverImage ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
@@ -139,14 +144,17 @@ function ItemCard({
             size={48}
           />
         )}
-        <div className="flex min-w-0 flex-1 items-start justify-between gap-3">
+        <div className="min-w-0 flex-1">
           {/* break-keep: without it Korean wraps mid-word (실시간 샤/라웃) once the
               card narrows, which it does now that the market sits inside a
               boxed section. keep-all is the correct CJK line-break rule. */}
           <h3 className="text-base font-extrabold tracking-[-0.02em] text-ink break-keep">
             {item.title}
           </h3>
-          <div className="flex flex-none flex-col items-end gap-1">
+          {/* Under the title, not in a column beside it: stacked on the right,
+              the badges took a fixed slice of a narrow card and squeezed the
+              title into two-character lines (실시간 / 샤라웃). */}
+          <div className="mt-1.5 flex flex-wrap items-center gap-1">
             <span className="rounded-full bg-coral-chip px-2.5 py-1 text-2xs font-semibold text-coral-deep">
               {t(`types.${item.itemType}`)}
             </span>
@@ -225,7 +233,7 @@ function ItemCard({
                 spent the mochi, with the cost shown nowhere in between. Stating
                 the spend and the resulting balance is the minimum friction a
                 value transfer should carry. */}
-            <div className="mb-2 rounded-md bg-white px-4 py-3">
+            <div className="mb-2 rounded-md bg-panel px-4 py-3">
               <p className="text-sm font-bold text-ink break-keep">
                 {t("confirmTitle")}
               </p>

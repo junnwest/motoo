@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { gsap, useGSAP, prefersReducedMotion, DUR } from "@/lib/motion";
 
 /**
  * Shared modal shell: backdrop, centered card, close button, and the three
@@ -34,9 +34,39 @@ export function Modal({
   className?: string;
 }) {
   const cardRef = useRef<HTMLDivElement>(null);
-  // Honoured explicitly rather than left to the library: someone who has asked
-  // their OS to reduce motion gets the fade and none of the movement.
-  const reduceMotion = useReducedMotion();
+  const backdropRef = useRef<HTMLButtonElement>(null);
+  // `rendered` lags `open` on the way out so the dialog can animate before it
+  // unmounts; on the way in they flip together.
+  const [rendered, setRendered] = useState(open);
+  if (open && !rendered) setRendered(true);
+
+  useGSAP(
+    () => {
+      const card = cardRef.current;
+      const backdrop = backdropRef.current;
+      if (!card || !backdrop) return;
+      // Someone who has asked their OS to reduce motion gets the fade and none
+      // of the movement. Rises 8px into place — small on purpose: a dialog
+      // that flies in from off-screen reads as decoration.
+      const still = prefersReducedMotion();
+      if (open) {
+        gsap.fromTo(backdrop, { opacity: 0 }, { opacity: 1, duration: DUR.swift });
+        gsap.fromTo(
+          card,
+          still ? { opacity: 0 } : { opacity: 0, y: 8, scale: 0.98 },
+          { opacity: 1, y: 0, scale: 1, duration: 0.22 },
+        );
+      } else {
+        gsap.to(backdrop, { opacity: 0, duration: DUR.swift });
+        gsap.to(card, {
+          ...(still ? { opacity: 0 } : { opacity: 0, y: 4, scale: 0.99 }),
+          duration: DUR.swift,
+          onComplete: () => setRendered(false),
+        });
+      }
+    },
+    { dependencies: [open, rendered] },
+  );
 
   useEffect(() => {
     if (!open) return;
@@ -110,47 +140,33 @@ export function Modal({
     };
   }, [open, onClose]);
 
-  // Note the shape: the portal stays mounted and `open` is tested *inside*
-  // AnimatePresence. Returning null on !open — which this did — means React
-  // unmounts before anything can animate out, so a dialog would fade in and
-  // then vanish. The focus-trap effect above still keys off `open`, so focus
-  // returns the moment it closes, not when the animation finishes.
+  // Note the shape: the dialog unmounts on `rendered`, not `open`. Returning
+  // null on !open — which this once did — means React unmounts before anything
+  // can animate out. The focus-trap effect above still keys off `open`, so
+  // focus returns the moment it closes, not when the animation finishes.
   if (typeof document === "undefined") return null;
 
   return createPortal(
-    <AnimatePresence>
-      {open && (
+    <>
+      {rendered && (
         <div
           className="fixed inset-0 z-[100] flex items-center justify-center p-4"
           role="dialog"
           aria-modal="true"
           aria-labelledby={titleId}
         >
-          <motion.button
+          <button
+            ref={backdropRef}
             type="button"
             aria-label={closeLabel}
             onClick={onClose}
             className="absolute inset-0 cursor-default bg-ink/40 backdrop-blur-[2px]"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.15 }}
           />
 
-          <motion.div
+          <div
             ref={cardRef}
             tabIndex={-1}
             className={`relative w-full max-w-[420px] rounded-2xl border border-line-2 bg-card p-7 shadow-float outline-none sm:p-8 ${className}`}
-            // Rises 8px into place. Small on purpose: a dialog that flies in
-            // from off-screen is the kind of motion that reads as decoration.
-            initial={
-              reduceMotion ? { opacity: 0 } : { opacity: 0, y: 8, scale: 0.98 }
-            }
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={
-              reduceMotion ? { opacity: 0 } : { opacity: 0, y: 4, scale: 0.99 }
-            }
-            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
           >
             <button
               type="button"
@@ -173,10 +189,10 @@ export function Modal({
               </svg>
             </button>
             {children}
-          </motion.div>
+          </div>
         </div>
       )}
-    </AnimatePresence>,
+    </>,
     document.body,
   );
 }

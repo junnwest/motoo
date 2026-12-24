@@ -1,5 +1,6 @@
 "use server";
 
+import { currentLocale } from "@/i18n/current";
 import { z } from "zod";
 import { headers } from "next/headers";
 import { Prisma } from "@prisma/client";
@@ -107,7 +108,11 @@ export async function signupUser(
     const h = await headers();
     const host = h.get("x-forwarded-host") ?? h.get("host") ?? "localhost:3000";
     const proto = h.get("x-forwarded-proto") ?? "http";
-    await sendVerificationEmail(created.id, `${proto}://${host}`);
+    await sendVerificationEmail(
+      created.id,
+      `${proto}://${host}`,
+      await currentLocale(),
+    );
   } catch {
     // swallowed on purpose — see above
   }

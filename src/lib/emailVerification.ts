@@ -1,6 +1,8 @@
 import { createHash, randomBytes } from "node:crypto";
 import { prisma } from "@/lib/db";
 import { getEmailProvider } from "@/lib/email";
+import { emailCopy } from "@/lib/email/copy";
+import { defaultLocale, type Locale } from "@/i18n/config";
 import { reportWarning } from "@/lib/report";
 
 /**
@@ -65,7 +67,9 @@ async function issue(
 export async function sendVerificationEmail(
   backerId: string,
   origin: string,
+  locale: Locale = defaultLocale,
 ): Promise<{ ok: true }> {
+  const t = emailCopy(locale);
   const backer = await prisma.backer.findUnique({
     where: { id: backerId },
     select: { email: true, nickname: true, emailVerifiedAt: true },
@@ -75,15 +79,15 @@ export async function sendVerificationEmail(
   const token = await issue(backerId, "verify");
   const result = await getEmailProvider().send({
     to: backer.email,
-    subject: "[motoo] 이메일 주소 확인",
+    subject: t("verify.subject"),
     text: [
-      `${backer.nickname}님, 안녕하세요.`,
+      t("greeting", { name: backer.nickname }),
       "",
-      "아래 링크를 열어 이메일 주소를 확인해 주세요. 24시간 안에 사용해야 해요.",
+      t("verify.body"),
       "",
       `${origin}/verify/${token}`,
       "",
-      "확인하지 않아도 motoo는 그대로 이용할 수 있어요. 다만 비밀번호를 잊었을 때 이 주소로만 재설정 링크를 보낼 수 있어요.",
+      t("verify.note"),
     ].join("\n"),
   });
   // This is the mail `assertCanPurchase` gates donating on — a silently
@@ -113,7 +117,9 @@ export async function requestEmailChange(
   backerId: string,
   newEmail: string,
   origin: string,
+  locale: Locale = defaultLocale,
 ): Promise<ChangeEmailResult> {
+  const t = emailCopy(locale);
   const normalized = newEmail.trim().toLowerCase();
   const backer = await prisma.backer.findUnique({
     where: { id: backerId },
@@ -134,15 +140,15 @@ export async function requestEmailChange(
 
   const confirmResult = await getEmailProvider().send({
     to: normalized,
-    subject: "[motoo] 새 이메일 주소 확인",
+    subject: t("change.subject"),
     text: [
-      `${backer.nickname}님, 안녕하세요.`,
+      t("greeting", { name: backer.nickname }),
       "",
-      "이 주소를 motoo 계정의 새 이메일로 사용하려면 아래 링크를 열어주세요. 24시간 안에 사용해야 해요.",
+      t("change.body"),
       "",
       `${origin}/verify/${token}`,
       "",
-      "본인이 요청한 것이 아니라면 이 메일은 무시해 주세요. 링크를 열기 전까지는 아무것도 바뀌지 않아요.",
+      t("change.ignore"),
     ].join("\n"),
   });
   if (!confirmResult.ok) {
@@ -156,14 +162,14 @@ export async function requestEmailChange(
   // deliberately carries no link — its only job is to be noticed.
   const noticeResult = await getEmailProvider().send({
     to: backer.email,
-    subject: "[motoo] 이메일 주소 변경 요청",
+    subject: t("changeNotice.subject"),
     text: [
-      `${backer.nickname}님, 안녕하세요.`,
+      t("greeting", { name: backer.nickname }),
       "",
-      `계정 이메일을 ${normalized} (으)로 변경해 달라는 요청이 접수됐어요.`,
-      "새 주소에서 확인 링크를 열기 전까지는 변경되지 않아요.",
+      t("changeNotice.body", { email: normalized }),
+      t("changeNotice.pending"),
       "",
-      "본인이 요청한 것이 아니라면 지금 비밀번호를 변경해 주세요.",
+      t("changeNotice.warning"),
     ].join("\n"),
   });
   if (!noticeResult.ok) {
